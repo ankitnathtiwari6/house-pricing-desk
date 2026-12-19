@@ -59,6 +59,21 @@ Each device keeps its own data. Every month:
 
 Use the export file as a backup too. Browsers can clear saved data, so export after any big change.
 
+## Live site (GitHub Pages)
+
+https://ankitnathtiwari6.github.io/house-pricing-desk/
+
+The site is the static build on the `gh-pages` branch. To publish a new version:
+
+```bash
+npm run build:pages          # static site in out/, for the /house-pricing-desk/ path
+touch out/.nojekyll
+cd out && git init -b gh-pages && git add -A && git commit -m "Deploy" \
+  && git push -f https://github.com/ankitnathtiwari6/house-pricing-desk.git gh-pages
+```
+
+Each person's data (prices, quotes) stays in their own browser. Use Settings → export / import to share it.
+
 ## Deploy to Vercel (later)
 
 The app is all static pages, so any static host works. On Vercel:
