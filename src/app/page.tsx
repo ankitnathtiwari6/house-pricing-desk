@@ -1,69 +1,83 @@
-import Image from "next/image";
+"use client";
+import Link from "next/link";
+import { useMemo } from "react";
+import { usePriced, useHydrated, orderedItems } from "@/lib/store";
+import { PACKAGES, slabTable } from "@/lib/pricing";
+import { TARGET } from "@/lib/discover";
+import { num } from "@/lib/format";
 
 export default function Home() {
+  const s = usePriced();
+  const hydrated = useHydrated();
+  const items = orderedItems(s.catalogue).filter((it) => !it.ref);
+  const checked = items.filter((it) => s.findings.filter((f) => f.itemId === it.id).length >= TARGET).length;
+  const t = useMemo(() => slabTable(1200, s.catalogue, s.model, true), [s.catalogue, s.model]);
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <div className={"mx-auto max-w-3xl " + (hydrated ? "" : "opacity-0")}>
+      <h1 className="text-3xl sm:text-4xl">How we price a house</h1>
+      <p className="mt-2 text-lg text-muted">Three steps, in this order. First we collect real prices, then we build packages from them, then we quote.</p>
+
+      <ol className="mt-6 space-y-4">
+        <Step
+          n={1}
+          href="/prices"
+          title="Find prices"
+          text={`Ask shops and dealers what cement, steel, tiles and the rest really cost. Write each price down. Every item needs ${TARGET} prices.`}
+          status={
+            <>
+              <strong>
+                {checked} of {items.length}
+              </strong>{" "}
+              items checked
+              <span className="mt-2 block h-2 overflow-hidden rounded-full bg-bg2">
+                <span className="block h-full rounded-full bg-ok" style={{ width: `${(checked / Math.max(1, items.length)) * 100}%` }} />
+              </span>
+            </>
+          }
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+        <Step
+          n={2}
+          href="/packages"
+          title="Make packages"
+          text="Decide which brand goes into Basic, Standard, Premium and Luxury. The price per sq ft for each package comes out of that."
+          status={
+            <span className="tnum">
+              G+1 today: {PACKAGES.map((p, i) => `${p} ₹${num(t.rows[i][1])}`).join(" · ")}
+            </span>
+          }
+        />
+        <Step
+          n={3}
+          href="/quote"
+          title="Price a house"
+          text="Start from a package, then change what the client wants: rooms, ceiling height, foundation, brands, items. The price per sq ft moves with each change, and the quote shows why. Share it as a PDF or on WhatsApp."
+          status={<>{s.quotes.length} quotes saved</>}
+        />
+      </ol>
+
+      {checked < items.length && (
+        <p className="mt-6 rounded-lg border border-line bg-white p-4 text-sm">
+          <strong>About today&apos;s prices: </strong>
+          the prices in the app now are starting estimates from our first price sheet. Nobody has checked them at a shop yet. Every price says where it came from, so you can always see
+          which ones have been checked.
+        </p>
+      )}
     </div>
+  );
+}
+
+function Step({ n, href, title, text, status }: { n: number; href: string; title: string; text: string; status: React.ReactNode }) {
+  return (
+    <li>
+      <Link href={href} className="card flex gap-4 p-4 hover:border-brick sm:p-5">
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brick font-display text-lg text-white">{n}</span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-display text-xl">{title}</span>
+          <span className="mt-1 block">{text}</span>
+          <span className="mt-3 block text-sm text-muted">{status}</span>
+        </span>
+      </Link>
+    </li>
   );
 }

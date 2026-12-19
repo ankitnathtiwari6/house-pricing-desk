@@ -1,0 +1,4462 @@
+{
+  "packages": [
+    "Basic",
+    "Standard",
+    "Premium",
+    "Luxury"
+  ],
+  "groups": [
+    "Foundation",
+    "Structure",
+    "Finishes",
+    "Doors & windows",
+    "Services",
+    "Interiors",
+    "Outside"
+  ],
+  "catalogue": [
+    {
+      "id": "cement",
+      "group": "Structure",
+      "name": "Cement, 50 kg bag",
+      "unit": "bag",
+      "packageDefaults": [
+        "local",
+        "acc",
+        "ultra",
+        "ultra53"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Regional PPC (Prism, Mangalam, JK Lakshmi)",
+          "rate": 365,
+          "low": 340,
+          "high": 390,
+          "online": {
+            "price": 360,
+            "source": "Ajira Traders (Gorakhpur dealer)",
+            "url": "https://www.ajiratraders.in/",
+            "note": "Gorakhpur dealer site, cement Rs 360/bag (brand not named). Comaron puts Lucknow average PPC at Rs 365-380 (Apr 2026).",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "shree",
+          "label": "Shree / Bangur PPC",
+          "rate": 370,
+          "low": 344,
+          "high": 395,
+          "online": {
+            "price": 378,
+            "source": "Comaron",
+            "url": "https://www.comaron.com/blog/cement-price-today-india-2026",
+            "note": "Shree PPC Rs 370-385/bag national range, Apr 2026; midpoint. Bangur not listed separately.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "acc",
+          "label": "ACC Gold / Ambuja Compocem PPC",
+          "rate": 400,
+          "low": 385,
+          "high": 415,
+          "online": {
+            "price": 388,
+            "source": "Comaron",
+            "url": "https://www.comaron.com/blog/cement-price-today-india-2026",
+            "note": "PPC ranges Apr 2026: ACC Rs 380-395, Ambuja Rs 375-390/bag; midpoint of ACC. Not specific to ACC Gold or Compocem.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "ultra",
+          "label": "UltraTech PPC",
+          "rate": 405,
+          "low": 390,
+          "high": 420,
+          "online": {
+            "price": 403,
+            "source": "Comaron",
+            "url": "https://www.comaron.com/blog/cement-price-today-india-2026",
+            "note": "UltraTech PPC Rs 395-410/bag national range, Apr 2026; midpoint. Makers raised prices about Rs 15-20/bag in Apr 2026.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "ultra53",
+          "label": "UltraTech Super / Weather Plus OPC 53",
+          "rate": 440,
+          "low": 420,
+          "high": 466,
+          "online": {
+            "price": 455,
+            "source": "Comaron",
+            "url": "https://www.comaron.com/blog/cement-price-today-india-2026",
+            "note": "UltraTech OPC 53 Rs 445-465/bag, Apr 2026; midpoint. Super / Weather Plus not priced separately.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "steel",
+      "group": "Structure",
+      "name": "TMT steel bars (सरिया) Fe500D / 550D",
+      "unit": "kg",
+      "packageDefaults": [
+        "kamdhenu",
+        "jindal",
+        "tata",
+        "tata"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Secondary mill Fe500",
+          "rate": 54,
+          "low": 50,
+          "high": 58,
+          "online": {
+            "price": 48.7,
+            "source": "Nexizo",
+            "url": "https://nexizo.ai/mild-steel-category/secondary-tmt-location-raipur-grade-fe-500",
+            "note": "Secondary TMT Fe500 10-25mm, Raipur Rs 48,700/MT (13 Nov 2026) = Rs 48.7/kg, ex-works, without GST; freight to UP extra. About Rs 57.5/kg with 18% GST.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "kamdhenu",
+          "label": "Kamdhenu NXT",
+          "rate": 58,
+          "low": 55,
+          "high": 62,
+          "online": {
+            "price": 61,
+            "source": "Tata nexarc",
+            "url": "https://www.tatanexarc.com/steel/tmt-bars/tmt-bars-in-uttar-pradesh/lucknow-price/",
+            "note": "Lucknow, Kamdhenu Fe500 Rs 60-62/kg (Fe550 Rs 61-63), updated 3 Dec 2026; midpoint; GST and freight extra. Lucknow IndiaMART dealer lists Kamdhenu Nxt 12mm at Rs 59/kg.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "sail",
+          "label": "SAIL SeQR",
+          "rate": 62,
+          "low": 58,
+          "high": 70,
+          "online": {
+            "price": 75,
+            "source": "Tata nexarc",
+            "url": "https://www.tatanexarc.com/steel/tmt-bars/tmt-bars-in-uttar-pradesh/lucknow-price/",
+            "note": "Lucknow, SAIL Fe500 Rs 74-76/kg (Fe550 Rs 75-77), updated 3 Dec 2026; midpoint; GST and freight extra.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "jindal",
+          "label": "Jindal Panther",
+          "rate": 65,
+          "low": 61,
+          "high": 72,
+          "online": {
+            "price": 70.8,
+            "source": "MeltValue",
+            "url": "https://meltvalue.com/in/steel-rate",
+            "note": "Jindal Panther 12mm, Lucknow, from brand-site prices read 18 Dec 2026: Rs 83.54/kg with GST = Rs 70.80/kg without GST.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "tata",
+          "label": "Tata Tiscon 500SD",
+          "rate": 66,
+          "low": 62,
+          "high": 75,
+          "online": {
+            "price": 70,
+            "source": "Tata nexarc",
+            "url": "https://www.tatanexarc.com/steel/tmt-bars/tmt-bars-in-uttar-pradesh/lucknow-price/",
+            "note": "Lucknow, Tata Tiscon Fe500D Rs 69-71/kg, updated 3 Dec 2026; midpoint; GST and freight extra (about Rs 82.6 with GST).",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "jsw",
+          "label": "JSW Neosteel 550D",
+          "rate": 66,
+          "low": 60,
+          "high": 76,
+          "online": {
+            "price": 71.35,
+            "source": "MeltValue",
+            "url": "https://meltvalue.com/in/steel-rate",
+            "note": "JSW Neosteel 550D 12mm, Lucknow, from JSW price list dated 8 Dec 2026: Rs 84.20/kg with GST = Rs 71.35/kg without GST.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bwire",
+      "group": "Structure",
+      "name": "Binding wire (बंधाई तार) 18 gauge",
+      "unit": "kg",
+      "packageDefaults": [
+        "b",
+        "b",
+        "b",
+        "b"
+      ],
+      "options": [
+        {
+          "id": "b",
+          "label": "Annealed GI binding wire, 18 gauge",
+          "rate": 90,
+          "low": 80,
+          "high": 100,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bricks",
+      "group": "Structure",
+      "name": "Bricks (ईंट), per brick",
+      "unit": "nos",
+      "packageDefaults": [
+        "b1",
+        "b1",
+        "b1",
+        "b1"
+      ],
+      "options": [
+        {
+          "id": "b2",
+          "label": "2nd class red brick",
+          "rate": 6.5,
+          "low": 6,
+          "high": 7,
+          "online": {
+            "price": 6,
+            "source": "InfraLens",
+            "url": "https://infralens.in/prices/masonry/lucknow",
+            "note": "Lucknow red clay brick 9x4x3, Rs 6/piece (range Rs 5-7), 29 Nov 2026. Class not stated, so treated as ordinary or 2nd class. No Gorakhpur 2nd-class quote found.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "b1",
+          "label": "1st class red brick 9×4×3",
+          "rate": 8.5,
+          "low": 8,
+          "high": 9,
+          "online": {
+            "price": 9,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/s-a-interlocking-industries",
+            "note": "Gorakhpur seller, 'avval' class A brick 9x4x3, Rs 9/piece, undated. Ajira Traders (Gorakhpur) lists Rs 16,000 per 2,000 bricks = Rs 8/brick.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "fly",
+          "label": "Fly-ash brick",
+          "rate": 7,
+          "low": 6.5,
+          "high": 8,
+          "online": {
+            "price": 9.25,
+            "source": "Dial4Trade",
+            "url": "https://www.dial4trade.com/gorakhpur/fly-ash-brick.htm",
+            "note": "Maruti Fly Ash Bricks Industries, Gorakhpur, Rs 9.25/piece, undated. InfraLens Lucknow shows Rs 5 (range Rs 4-6), so the Gorakhpur listing may be high.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "aac",
+          "label": "AAC block, per brick equivalent",
+          "rate": 10,
+          "low": 9,
+          "high": 11,
+          "online": {
+            "price": 7,
+            "source": "InfraLens",
+            "url": "https://infralens.in/prices/masonry/lucknow",
+            "note": "Lucknow AAC 600x200x200 block Rs 84/piece (0.024 m3), 29 Nov 2026. Converted at about 12 bricks per block (about 0.002 m3 per brick with mortar), so about Rs 7 per brick equivalent.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "morang",
+      "group": "Structure",
+      "name": "Coarse sand (मौरंग)",
+      "unit": "cft",
+      "packageDefaults": [
+        "m",
+        "m",
+        "m",
+        "m"
+      ],
+      "options": [
+        {
+          "id": "m",
+          "label": "Morang for RCC and external plaster",
+          "rate": 75,
+          "low": 65,
+          "high": 90,
+          "online": {
+            "price": 60,
+            "source": "Ajira Traders (Gorakhpur dealer)",
+            "url": "https://www.ajiratraders.in/",
+            "note": "Gorakhpur, morang / construction sand Rs 60/cft. Other listings: IndiaMART Gorakhpur Rs 90-93/cft (without tax), Tradeindia Deoria Rs 55/cft. All undated.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sand",
+      "group": "Structure",
+      "name": "Fine sand (बालू)",
+      "unit": "cft",
+      "packageDefaults": [
+        "s",
+        "s",
+        "s",
+        "s"
+      ],
+      "options": [
+        {
+          "id": "s",
+          "label": "Local sand for masonry, PCC, plaster",
+          "rate": 30,
+          "low": 25,
+          "high": 35,
+          "online": {
+            "price": 25,
+            "source": "IndiaMART",
+            "url": "https://dir.indiamart.com/gorakhpur/construction-sand.html",
+            "note": "Gorakhpur directory, plastering construction sand, Rs 25/cft (Singhal Building Material). Price shown as approximate, undated.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gitti",
+      "group": "Structure",
+      "name": "Stone aggregate 20 mm (गिट्टी)",
+      "unit": "cft",
+      "packageDefaults": [
+        "g",
+        "g",
+        "g",
+        "g"
+      ],
+      "options": [
+        {
+          "id": "g",
+          "label": "Stone aggregate 20 mm",
+          "rate": 70,
+          "low": 60,
+          "high": 80,
+          "online": {
+            "price": 80,
+            "source": "Ajira Traders (Gorakhpur dealer)",
+            "url": "https://www.ajiratraders.in/",
+            "note": "Gorakhpur, 20 mm crushed aggregate, Rs 80/cft.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "civlab",
+      "group": "Structure",
+      "name": "Civil labour contract (ठेकेदारी), per sq ft",
+      "unit": "sqft",
+      "packageDefaults": [
+        "t",
+        "t",
+        "t",
+        "t"
+      ],
+      "options": [
+        {
+          "id": "t",
+          "label": "Thekedari: RCC with centring, brickwork, plaster",
+          "rate": 240,
+          "low": 200,
+          "high": 300,
+          "online": {
+            "price": 330,
+            "source": "HouseYog",
+            "url": "https://www.houseyog.com/blog/house-construction-labour-rate-per-sq-ft/",
+            "note": "National labour-only stage rates (Feb 2026): RCC incl. shuttering Rs 140-220, brickwork Rs 70-120, plaster Rs 40-70; sum of midpoints = Rs 330/sqft. Not UP-specific. Full labour for small towns is Rs 350-500.",
+            "at": "2026-12-18"
+          }
+        }
+      ],
+      "kind": "fixed",
+      "section": "Labour contracts"
+    },
+    {
+      "id": "fndlab",
+      "group": "Foundation",
+      "name": "Foundation labour (नींव), per sq ft plinth",
+      "unit": "sqft",
+      "packageDefaults": [
+        "t",
+        "t",
+        "t",
+        "t"
+      ],
+      "options": [
+        {
+          "id": "t",
+          "label": "Excavation, PCC, footings, plinth beams, backfill",
+          "rate": 55,
+          "low": 45,
+          "high": 70,
+          "online": {
+            "price": 75,
+            "source": "HouseYog",
+            "url": "https://www.houseyog.com/blog/house-construction-labour-rate-per-sq-ft/",
+            "note": "Excavation and foundation labour (excavation, PCC, footing, backfill) Rs 60-90/sqft, national, Feb 2026; midpoint. Area basis not stated.",
+            "at": "2026-12-18"
+          }
+        }
+      ],
+      "kind": "fixed",
+      "section": "Labour contracts"
+    },
+    {
+      "id": "fill",
+      "group": "Foundation",
+      "name": "Plinth filling (भराई)",
+      "unit": "cft",
+      "packageDefaults": [
+        "earth",
+        "sand",
+        "sand",
+        "sand"
+      ],
+      "options": [
+        {
+          "id": "earth",
+          "label": "Earth filling, rammed in layers",
+          "rate": 15,
+          "low": 12,
+          "high": 20,
+          "online": {
+            "price": 14,
+            "source": "civilengineer17 blog (citing CPWD DSR 2026)",
+            "url": "https://civilengineer17.blogspot.com/2026/05/backfilling-plinth-filling-quantity.html?m=1",
+            "note": "Backfilling about Rs 491/m3 incl. watering and compaction = about Rs 13.9/cft. Not checked against the DSR itself. An IndiaMART earth-filling service lists Rs 30/cft.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "sand",
+          "label": "Sand filling, rammed",
+          "rate": 28,
+          "low": 22,
+          "high": 35,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No usable UP rate found. InfraLens Delhi compacted sand filling Rs 5,092-6,487/m3 (about Rs 144-184/cft) is Delhi-only and looks high; page blocked (403).",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "termite",
+      "group": "Foundation",
+      "name": "Anti-termite treatment (दीमक दवा)",
+      "unit": "sqft",
+      "packageDefaults": [
+        "t",
+        "t",
+        "t",
+        "t"
+      ],
+      "options": [
+        {
+          "id": "t",
+          "label": "Chlorpyrifos treatment, IS 6313",
+          "rate": 7,
+          "low": 5,
+          "high": 10,
+          "online": {
+            "price": 3.5,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/decentpestcontrol/pest-control-services.html",
+            "note": "Lucknow seller, residential chemical anti-termite treatment Rs 3.50/sqft. Same seller: one-time treatment Rs 12/sqft, pre-con piping Rs 22/sqft. Other pre-con listings Rs 3-10/sqft.",
+            "at": "2026-12-18"
+          }
+        }
+      ],
+      "kind": "fixed",
+      "section": "Services and fees"
+    },
+    {
+      "id": "dpc",
+      "group": "Foundation",
+      "name": "Damp proof course (DPC) at plinth level",
+      "unit": "rft",
+      "packageDefaults": [
+        "pcc",
+        "pcc",
+        "pcc",
+        "pcc"
+      ],
+      "options": [
+        {
+          "id": "pcc",
+          "label": "40 mm PCC 1:2:4 with waterproof compound, on walls",
+          "rate": 45,
+          "low": 35,
+          "high": 60,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "floortile",
+      "group": "Finishes",
+      "name": "Floor tiles, supply",
+      "unit": "sqft",
+      "packageDefaults": [
+        "morbi22",
+        "kaj22",
+        "kaj24",
+        "simp24"
+      ],
+      "options": [
+        {
+          "id": "morbi22",
+          "label": "Morbi unbranded vitrified 2×2",
+          "rate": 30,
+          "low": 23,
+          "high": 40,
+          "online": {
+            "price": 24,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/vitrified-tiles.html",
+            "note": "Morbi 600x600 vitrified listings Rs21.5-35/sqft ex-factory (Linum Ceramic Rs24); freight to UP and GST may be extra",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "somany22",
+          "label": "Somany vitrified 2×2",
+          "rate": 50,
+          "low": 40,
+          "high": 85,
+          "online": {
+            "price": 50,
+            "source": "IndiaMART (Varanasi)",
+            "url": "https://dir.indiamart.com/varanasi/somani-floor-tiles.html",
+            "note": "J.P. Marble Varanasi, Somany 2x2 double-charge Rs770/box of 4 tiles (~15.5 sqft) = ~Rs50/sqft; InfraLens Lucknow est. Rs51",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "kaj22",
+          "label": "Kajaria vitrified 2×2",
+          "rate": 55,
+          "low": 45,
+          "high": 90,
+          "online": {
+            "price": 52,
+            "source": "InfraLens (Lucknow)",
+            "url": "https://infralens.in/prices/tiles/lucknow",
+            "note": "Kajaria 600x600 glossy, Lucknow, updated Nov 2026 (dealer-retail band 31-73; page says inferred). Lucknow IndiaMART dealers Rs44-70",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "johnson22",
+          "label": "Johnson vitrified 2×2",
+          "rate": 50,
+          "low": 40,
+          "high": 80,
+          "online": {
+            "price": 50,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/johnson-floor-tiles.html",
+            "note": "Johnson Porselano glossy vitrified 2x2, Hyderabad seller Rs50/sqft; other listings Rs25-70; Varanasi Marbonite Rs740/box (box size not stated)",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "kaj24",
+          "label": "Kajaria GVT 2×4",
+          "rate": 75,
+          "low": 59,
+          "high": 190,
+          "online": {
+            "price": 65,
+            "source": "IndiaMART (Lucknow)",
+            "url": "https://dir.indiamart.com/lucknow/kajaria-floor-tiles.html",
+            "note": "Kajaria GVT Tolosa Grey 60x120 polished, Ubuild Better Lucknow Rs65/sqft; other dealers Rs59-90",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "somany24",
+          "label": "Somany GVT 2×4",
+          "rate": 75,
+          "low": 70,
+          "high": 150,
+          "online": {
+            "price": 72,
+            "source": "Construction World",
+            "url": "https://www.constructionworld.in/articles/products/Durable-Tiles/2081",
+            "note": "Somany Duragres GVT Rs65-80/sqft, midpoint; article undated, no current dealer per-sqft price found",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "simp24",
+          "label": "Simpolo GVT 2×4",
+          "rate": 90,
+          "low": 80,
+          "high": 200,
+          "online": {
+            "price": 65,
+            "source": "Chabsons",
+            "url": "https://www.chabsons.com/products/1187-glossy-simpolo-tiles-prozzo-glossy-1200x600x8-5-mm-48inchx24inchx0-34inch",
+            "note": "Simpolo Prozzo glossy 1200x600 selling Rs65/sqft incl tax (MRP Rs83); 3 tiles/box = 23.25 sqft",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "slab",
+          "label": "Large slab 800×1600",
+          "rate": 120,
+          "low": 80,
+          "high": 250,
+          "online": {
+            "price": 126,
+            "source": "Orientbell",
+            "url": "https://www.orientbell.com/tiles/800x1600-tiles?cat=156",
+            "note": "Orientbell 800x1600 PGVT variants Rs126-178/sqft (category avg ~Rs106); lowest named popular variant used",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "marble",
+          "label": "Italian marble",
+          "rate": 450,
+          "low": 300,
+          "high": 800,
+          "online": {
+            "price": 492,
+            "source": "InfraLens (Lucknow)",
+            "url": "https://infralens.in/prices/tiles/lucknow",
+            "note": "Italian Statuario 20mm slab, Lucknow Nov 2026, band 246-737 (inferred); material only, laying/polishing extra",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tilelay",
+      "group": "Finishes",
+      "name": "Tile laying with adhesive and grout",
+      "unit": "sqft",
+      "packageDefaults": [
+        "std",
+        "std",
+        "lf",
+        "lf"
+      ],
+      "options": [
+        {
+          "id": "std",
+          "label": "Standard sizes",
+          "rate": 30,
+          "low": 25,
+          "high": 40,
+          "online": {
+            "price": 38,
+            "source": "Studio Matrx",
+            "url": "https://www.studiomatrx.org/guides/flooring-labour-cost-india",
+            "note": "Labour Rs18-35 tier-2/3 incl. Lucknow (mid ~26) + adhesive Rs12 low end; grout extra (Rs6-15 labour). Sum computed",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "lf",
+          "label": "Large format 2×4 and above",
+          "rate": 45,
+          "low": 40,
+          "high": 60,
+          "online": {
+            "price": 57,
+            "source": "Studio Matrx",
+            "url": "https://www.studiomatrx.org/guides/flooring-labour-cost-india",
+            "note": "Large-format labour Rs45-80 (low end 45) + adhesive Rs12; grout extra. Sum computed",
+            "at": "2026-12-18"
+          }
+        }
+      ],
+      "kind": "fixed",
+      "section": "Labour contracts"
+    },
+    {
+      "id": "walltile",
+      "group": "Finishes",
+      "name": "Wall tiles for toilet and kitchen (dado)",
+      "unit": "sqft",
+      "packageDefaults": [
+        "local",
+        "somany",
+        "kajaria",
+        "simpolo"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Morbi ceramic 1×2",
+          "rate": 28,
+          "low": 21,
+          "high": 35,
+          "online": {
+            "price": 16,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/ceramic-wall-tiles.html",
+            "note": "Glossy 1x2 ceramic wall tile Rs195/box of 6 (=12 sqft) = ~Rs16/sqft ex-factory Morbi; freight extra. Other Morbi listings Rs40",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "somany",
+          "label": "Somany ceramic 1×2",
+          "rate": 45,
+          "low": 30,
+          "high": 55,
+          "online": {
+            "price": 65,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/somany-ceramic-tiles.html",
+            "note": "Somany Ziet 300x600 wall tile Rs65/sqft, single listing",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "kajaria",
+          "label": "Kajaria ceramic 1×2",
+          "rate": 50,
+          "low": 35,
+          "high": 80,
+          "online": {
+            "price": 41,
+            "source": "InfraLens (Lucknow)",
+            "url": "https://infralens.in/prices/tiles/lucknow",
+            "note": "Kajaria 300x450 ceramic wall, Lucknow Nov 2026 (band 23-58, inferred); 1x2 not listed. Housing.com Kajaria ceramic Rs35-80",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "simpolo",
+          "label": "Simpolo / Kajaria digital 2×4",
+          "rate": 80,
+          "low": 60,
+          "high": 150,
+          "online": {
+            "price": 65,
+            "source": "Chabsons",
+            "url": "https://www.chabsons.com/products/1187-glossy-simpolo-tiles-prozzo-glossy-1200x600x8-5-mm-48inchx24inchx0-34inch",
+            "note": "Simpolo Prozzo glossy 600x1200 Rs65/sqft selling (MRP 83); Kajaria 2x4 Lucknow dealers Rs58-65",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "antiskid",
+      "group": "Finishes",
+      "name": "Anti-skid tiles (toilets, balcony, OTS)",
+      "unit": "sqft",
+      "packageDefaults": [
+        "local",
+        "brand",
+        "brand",
+        "brand"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Morbi anti-skid 1×1",
+          "rate": 30,
+          "low": 25,
+          "high": 40,
+          "online": {
+            "price": 24,
+            "source": "IndiaMART",
+            "url": "https://dir.indiamart.com/rajkot/anti-skid-floor-tile.html",
+            "note": "300x300 anti-skid Rs241/box ex-works Morbi; assumed 10 tiles/box (~9.7 sqft). Other listing Rs140/box",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "brand",
+          "label": "Kajaria / Somany anti-skid",
+          "rate": 45,
+          "low": 35,
+          "high": 70,
+          "online": {
+            "price": 50,
+            "source": "Orientbell",
+            "url": "https://www.orientbell.com/bfm-anti-skid-ec-green",
+            "note": "Orientbell BFM anti-skid 300x300 Rs50/sqft (page MRP Rs64); no Kajaria/Somany anti-skid price found, used comparable brand",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "granite",
+      "group": "Finishes",
+      "name": "Granite / stone, laid (stairs, kitchen top)",
+      "unit": "sqft",
+      "packageDefaults": [
+        "local",
+        "local",
+        "jet",
+        "jet"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Regional granite (black / grey)",
+          "rate": 130,
+          "low": 110,
+          "high": 160,
+          "online": {
+            "price": 153,
+            "source": "InfraLens + Studio Matrx",
+            "url": "https://infralens.in/prices/tiles/lucknow",
+            "note": "Polished granite slab Lucknow Rs118 (85-150) + laying Rs35 (tier-2 stone laying Rs25-45, studiomatrx). Sum computed",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "jet",
+          "label": "Jet black / Tan brown polished",
+          "rate": 190,
+          "low": 150,
+          "high": 250,
+          "online": {
+            "price": 200,
+            "source": "Bricknbolt",
+            "url": "https://www.bricknbolt.com/blogs-and-articles/construction-guide/granite-flooring-cost-per-square-feet",
+            "note": "Tan Brown material Rs80-250 (mid 165) + labour Rs20-50 (35). Jet black slabs IndiaMART Rs200-350. Sum computed",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "quartz",
+          "label": "Quartz",
+          "rate": 700,
+          "low": 600,
+          "high": 1200,
+          "online": {
+            "price": 600,
+            "source": "HouseYog",
+            "url": "https://www.houseyog.com/blog/kitchen-construction-cost-india/",
+            "note": "Quartz countertop Rs400-800/sqft (2025 guide), midpoint; IndiaMART slab-only Rs325-700; NoBroker 2026 Rs200-500",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "paintint",
+      "group": "Finishes",
+      "name": "Interior paint: putty, primer, 2 coats, labour",
+      "unit": "sqft",
+      "packageDefaults": [
+        "tractor",
+        "apcolite",
+        "royale",
+        "aspira"
+      ],
+      "options": [
+        {
+          "id": "tractor",
+          "label": "Asian Tractor Emulsion / Berger Bison",
+          "rate": 18,
+          "low": 14,
+          "high": 22,
+          "online": {
+            "price": 22,
+            "source": "Construction Estimator India",
+            "url": "https://constructionestimatorindia.com/cost-of-painting-a-house-in-india/",
+            "note": "Mar 2026: Tractor Emulsion Rs12-18 mat+labour (mid 15) + putty 2 coats Rs3-5 + primer Rs2-4. Sum computed",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "apcolite",
+          "label": "Asian Apcolite Premium / Berger Silk",
+          "rate": 24,
+          "low": 20,
+          "high": 30,
+          "online": {
+            "price": 30,
+            "source": "Construction Estimator India",
+            "url": "https://constructionestimatorindia.com/cost-of-painting-a-house-in-india/",
+            "note": "Apcolite ~Rs20-25 mat+labour (mid 22.5) + putty/primer ~Rs7. Sum computed",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "royale",
+          "label": "Asian Royale / Nerolac Impressions",
+          "rate": 32,
+          "low": 28,
+          "high": 40,
+          "online": {
+            "price": 40,
+            "source": "Construction Estimator India",
+            "url": "https://constructionestimatorindia.com/cost-of-painting-a-house-in-india/",
+            "note": "Premium tier (Royale, Nerolac Impressions) Rs25-55; midpoint; unclear if putty included",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "aspira",
+          "label": "Royale Aspira / Dulux Velvet Touch",
+          "rate": 42,
+          "low": 36,
+          "high": 55,
+          "online": {
+            "price": 50,
+            "source": "Asian Paints budget calculator",
+            "url": "https://www.asianpaints.com/tools/plan/paint-budget-calculator.html",
+            "note": "Royale Aspira Rs47-53/sqft per AP calculator (columns unlabeled, likely incl. labour); aapkapainter luxury Rs28-45 ex-GST",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "paintext",
+      "group": "Finishes",
+      "name": "Exterior paint: primer, 2 coats, labour",
+      "unit": "sqft",
+      "packageDefaults": [
+        "apex",
+        "ultima",
+        "protek",
+        "protek"
+      ],
+      "options": [
+        {
+          "id": "apex",
+          "label": "Asian Apex / Berger WeatherCoat",
+          "rate": 22,
+          "low": 18,
+          "high": 28,
+          "online": {
+            "price": 20,
+            "source": "AapkaPainter",
+            "url": "https://aapkapainter.com/blog/painting-cost-in-hyderabad",
+            "note": "Exterior weatherproof emulsion 2 coats Rs15-25 incl material, labour, GST (Dec 2026); midpoint",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "ultima",
+          "label": "Apex Ultima / Dulux Weathershield",
+          "rate": 28,
+          "low": 24,
+          "high": 35,
+          "online": {
+            "price": 30,
+            "source": "Construction Estimator India",
+            "url": "https://constructionestimatorindia.com/cost-of-painting-a-house-in-india/",
+            "note": "Apex Ultima Rs30-50 (2026); other source Apex Ultima/Weathershield Rs22-35. Overlap value used",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "protek",
+          "label": "Ultima Protek waterproof system",
+          "rate": 38,
+          "low": 32,
+          "high": 48,
+          "online": {
+            "price": 32,
+            "source": "AapkaPainter (Hyderabad guide)",
+            "url": "https://aapkapainter.com/blog/painting-cost-in-hyderabad",
+            "note": "Search snippet: Apex Ultima Protek Rs25-38/sqft mat+labour; midpoint; scaffolding may add Rs5-10",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "elev",
+      "group": "Finishes",
+      "name": "Front elevation (एलिवेशन), per sq ft of feature",
+      "unit": "sqft",
+      "packageDefaults": [
+        "plain",
+        "texture",
+        "stone",
+        "acp"
+      ],
+      "options": [
+        {
+          "id": "plain",
+          "label": "Plain plaster and paint only (no feature)",
+          "rate": 0,
+          "low": 0,
+          "high": 0,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        },
+        {
+          "id": "texture",
+          "label": "Texture paint with grooves",
+          "rate": 45,
+          "low": 35,
+          "high": 60,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        },
+        {
+          "id": "stone",
+          "label": "Elevation tiles / stone cladding",
+          "rate": 180,
+          "low": 140,
+          "high": 240,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        },
+        {
+          "id": "acp",
+          "label": "ACP / HPL panels with frame",
+          "rate": 350,
+          "low": 280,
+          "high": 450,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wpterrace",
+      "group": "Finishes",
+      "name": "Roof waterproofing (छत)",
+      "unit": "sqft",
+      "packageDefaults": [
+        "coba",
+        "roofseal",
+        "app",
+        "pu"
+      ],
+      "options": [
+        {
+          "id": "coba",
+          "label": "Brickbat coba with waterproof compound",
+          "rate": 40,
+          "low": 25,
+          "high": 50,
+          "online": {
+            "price": 85,
+            "source": "NoBroker",
+            "url": "https://www.nobroker.in/blog/terrace-waterproofing",
+            "note": "Brickbat coba Rs85/sqft; IndiaMART Coimbatore listing Rs95",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "roofseal",
+          "label": "Dr Fixit Roofseal coating",
+          "rate": 55,
+          "low": 45,
+          "high": 85,
+          "online": {
+            "price": 55,
+            "source": "AapkaPainter",
+            "url": "https://aapkapainter.com/waterproofing-price-calculator",
+            "note": "Dr Fixit Roofseal Classic system Rs55/sqft (<3000 sqft); Roofseal Select Rs82; Dr Fixit blog basic coating Rs35-45",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "app",
+          "label": "APP membrane with protective screed",
+          "rate": 85,
+          "low": 65,
+          "high": 160,
+          "online": {
+            "price": 80,
+            "source": "HouseYog",
+            "url": "https://www.houseyog.com/blog/waterproofing-cost-per-sq-ft-india/",
+            "note": "APP 3mm Rs80-130 (low end); NoBroker Rs65, IndiaMART Rs60 (likely membrane only, screed extra)",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "pu",
+          "label": "PU liquid membrane",
+          "rate": 140,
+          "low": 100,
+          "high": 300,
+          "online": {
+            "price": 140,
+            "source": "HouseYog",
+            "url": "https://www.houseyog.com/blog/waterproofing-cost-per-sq-ft-india/",
+            "note": "Single-component PU Rs140-200 (low end); 2K PU Rs200-300; Asian Paints Rs180-250; wide spread across sources",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wptoilet",
+      "group": "Finishes",
+      "name": "Toilet sunken-slab waterproofing, per toilet",
+      "unit": "toilet",
+      "packageDefaults": [
+        "std",
+        "std",
+        "std",
+        "pu"
+      ],
+      "options": [
+        {
+          "id": "std",
+          "label": "Polymer cementitious (Dr Fixit Pidifin 2K)",
+          "rate": 6000,
+          "low": 4500,
+          "high": 9000,
+          "online": {
+            "price": 3750,
+            "source": "Studio Matrx",
+            "url": "https://www.studiomatrx.org/guides/bathroom-waterproofing-cost-india",
+            "note": "Cementitious 2K sunk-slab base ~40 sqft Rs2,500-5,000 (Jul 2026), midpoint. HouseYog sunken+floor 40 sqft Rs6,800-8,500",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "pu",
+          "label": "PU / membrane system",
+          "rate": 11000,
+          "low": 9000,
+          "high": 15000,
+          "online": {
+            "price": 7800,
+            "source": "Studio Matrx",
+            "url": "https://www.studiomatrx.org/guides/bathroom-waterproofing-cost-india",
+            "note": "PU applied Rs130-260/sqft x 40 sqft = Rs5,200-10,400, midpoint computed; full PU system w/ walls Rs12,000-22,000",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "apron",
+      "group": "Finishes",
+      "name": "Plinth protection around the house (अप्रन), 2 ft wide",
+      "unit": "rft",
+      "packageDefaults": [
+        "pcc",
+        "pcc",
+        "tile",
+        "tile"
+      ],
+      "options": [
+        {
+          "id": "pcc",
+          "label": "PCC 3″ on rammed earth, sloped away",
+          "rate": 160,
+          "low": 130,
+          "high": 200,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        },
+        {
+          "id": "tile",
+          "label": "Outdoor tiles / kota on PCC",
+          "rate": 260,
+          "low": 220,
+          "high": 320,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "group": "Doors & windows",
+      "name": "Door frame (चौखट) 3′6″ × 7′",
+      "unit": "frame",
+      "packageDefaults": [
+        "sal",
+        "sal",
+        "teak",
+        "burma"
+      ],
+      "options": [
+        {
+          "id": "ms",
+          "label": "MS pressed-steel frame",
+          "rate": 2800,
+          "low": 2300,
+          "high": 3500,
+          "online": {
+            "price": 1700,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/pressed-steel-door-frames.html",
+            "note": "Red-oxide pressed steel door frame listed Rs1,700/piece (1.5mm frames Rs1,650). Primer finish, ex-GST, fixing extra.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "mango",
+          "label": "Mango wood (budget, needs treatment)",
+          "rate": 3200,
+          "low": 2800,
+          "high": 4000,
+          "online": {
+            "price": 1033,
+            "source": "IndiaMART (SPM Industries, Hapur UP)",
+            "url": "https://m.indiamart.com/spm-industries-hapur/",
+            "note": "Timber only: mango wood Rs850/cft x 1.215 cft (4x2.5in section, 17.5 rft = 2x7+3.5). Excludes carpentry, treatment, wastage.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "sal",
+          "label": "Sal 4″×2½″",
+          "rate": 4800,
+          "low": 4000,
+          "high": 6000,
+          "online": {
+            "price": 3850,
+            "source": "IndiaMART (Gajanand Timber)",
+            "url": "https://m.indiamart.com/gajanandtimber",
+            "note": "Sal 7ft frame Rs220/running ft x 17.5 rft (2x7+3.5). Section size not stated in listing.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "sheesham",
+          "label": "Sheesham 4″×2½″",
+          "rate": 6500,
+          "low": 5500,
+          "high": 8000,
+          "online": {
+            "price": 1823,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/sheesham-wood.html",
+            "note": "Timber only: sheesham hardwood lumber Rs1,500/cft x 1.215 cft (4x2.5in, 17.5 rft). Excludes making. Planks listed up to Rs2,000/cft.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "teak",
+          "label": "Teak (Ghana / African / CP) 4″×2½″",
+          "rate": 8000,
+          "low": 6500,
+          "high": 10000,
+          "online": {
+            "price": 7500,
+            "source": "IndiaMART (Madhu Timber Depot)",
+            "url": "https://m.indiamart.com/madhutimberdepo/",
+            "note": "7ft teak wood door frame Rs7,500/piece; teak species/grade (Ghana/CP) not stated. Another seller lists teak chokhat Rs190/rft (=Rs3,325 for 17.5 rft).",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "burma",
+          "label": "Burma / old teak",
+          "rate": 15000,
+          "low": 12000,
+          "high": 20000,
+          "online": {
+            "price": 4253,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/burma-teak.html",
+            "note": "Timber only: Grade A Burma teak cut size ~Rs3,500/cft (listings Rs2,000-12,000) x 1.215 cft (4x2.5in, 17.5 rft). Excludes making; genuine old Burma teak can be far higher.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "wpc",
+          "label": "WPC frame (termite proof)",
+          "rate": 4200,
+          "low": 3500,
+          "high": 5000,
+          "online": {
+            "price": 2100,
+            "source": "IndiaMART (Green Plastwood)",
+            "url": "https://m.indiamart.com/impcat/wpc-door-frame.html",
+            "note": "WPC moulded chaukhat Rs120/ft x 17.5 rft. WPC frame listings range Rs85-175/ft, solid up to Rs270/ft.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "upvc",
+          "label": "UPVC frame",
+          "rate": 3000,
+          "low": 2500,
+          "high": 3800,
+          "online": {
+            "price": 3010,
+            "source": "IndiaMART (Haren)",
+            "url": "https://m.indiamart.com/impcat/upvc-door-frames.html",
+            "note": "Rigid PVC chaukhat 8ft Rs172/running ft x 17.5 rft. No uPVC per-rft listing found; uPVC frames listed per sq ft (Rs450-650).",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shutter",
+      "group": "Doors & windows",
+      "name": "Room door shutter (पल्ला) with hardware",
+      "unit": "door",
+      "packageDefaults": [
+        "flush",
+        "bwp",
+        "veneer",
+        "veneer"
+      ],
+      "options": [
+        {
+          "id": "flush",
+          "label": "Commercial flush door, painted, basic hardware",
+          "rate": 4500,
+          "low": 3500,
+          "high": 5500,
+          "online": {
+            "price": 1691,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/pine-wood-flush-door.html",
+            "note": "30mm pine/commercial flush door Rs69/sqft x 24.5 sqft (3.5x7). Shutter only, excludes paint and hardware.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "bwp",
+          "label": "BWP flush with laminate, SS hardware",
+          "rate": 7500,
+          "low": 6500,
+          "high": 9000,
+          "online": {
+            "price": 6000,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/laminated-flush-doors.html",
+            "note": "32mm laminated flush door, solid wood core, Rs6,000/piece; BWP grade not confirmed, hardware excluded. McCoyMart Bhutan Tuff BWP 32mm plain ~Rs5,300/door.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "veneer",
+          "label": "Teak veneer flush, polished, Godrej / Dorset",
+          "rate": 10000,
+          "low": 8500,
+          "high": 13000,
+          "online": {
+            "price": 6370,
+            "source": "IndiaMART (Thamarappally Brothers)",
+            "url": "https://m.indiamart.com/thamarappallybrotherstrading/",
+            "note": "Teak veneered flush door Rs260/sqft x 24.5 sqft. Unbranded; excludes polish and hardware. Godrej/Dorset brand price not found.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "wpc",
+          "label": "WPC shutter",
+          "rate": 6000,
+          "low": 5000,
+          "high": 7500,
+          "online": {
+            "price": 2200,
+            "source": "IndiaMART (Beeke WPC)",
+            "url": "https://m.indiamart.com/beeke-wpc/",
+            "note": "30mm interior WPC door Rs2,200/piece (size not stated). Per-sqft WPC listings Rs100-391/sqft.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "solid",
+          "label": "Solid teak panel door",
+          "rate": 30000,
+          "low": 22000,
+          "high": 45000,
+          "online": {
+            "price": 18000,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/sutarfurnitures/profile.html",
+            "note": "Teakwood panel door 37x79in, 32mm, Rs18,000/piece (Sutar listing Rs17,000). Door leaf only.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "maindoor",
+      "group": "Doors & windows",
+      "name": "Main entrance door with lock",
+      "unit": "door",
+      "packageDefaults": [
+        "flush",
+        "teakv",
+        "teakv",
+        "solid"
+      ],
+      "options": [
+        {
+          "id": "flush",
+          "label": "Flush door with laminate + MS safety grill",
+          "rate": 14000,
+          "low": 11000,
+          "high": 18000,
+          "online": {
+            "price": 15800,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/door-grilles.html",
+            "note": "Sum: laminated 32mm flush door Rs6,000/piece + MS safety grill door Rs400/sqft x 24.5 sqft (Rs9,800). Lock excluded.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "teakv",
+          "label": "Teak-finish panel door + Godrej lock",
+          "rate": 35000,
+          "low": 28000,
+          "high": 45000,
+          "online": {
+            "price": 14887,
+            "source": "IndiaMART + Amazon (via DealsMagnet)",
+            "url": "https://m.indiamart.com/maa-unchatimber-works",
+            "note": "Sum: sagwan teak door 7x3ft 35mm Rs11,000/piece + Godrej Arsa Bel Rose mortise handle set Rs3,887 on Amazon (MRP Rs12,130). Frame excluded.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "steel",
+          "label": "Steel security door",
+          "rate": 45000,
+          "low": 35000,
+          "high": 60000,
+          "online": {
+            "price": 18000,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/security-steel-door.html",
+            "note": "Metal safety security door Rs18,000/piece (generic). Blog quotes Tata Pravesh 84in ~Rs27,000; branded range Rs15k-50k.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "solid",
+          "label": "Solid teak carved door + digital lock",
+          "rate": 75000,
+          "low": 55000,
+          "high": 120000,
+          "online": {
+            "price": 32804,
+            "source": "IndiaMART + Amazon (via DealsMagnet)",
+            "url": "https://m.indiamart.com/yadavwood-engineeringworks",
+            "note": "Sum: 7ft CNC-carved teak door 32mm Rs25,000/piece + Godrej Catus Touch Pro digital lock Rs7,804 (MRP Rs14,999). Frame excluded; hand-carved can be far higher.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "toiletdoor",
+      "group": "Doors & windows",
+      "name": "Toilet door with frame",
+      "unit": "door",
+      "packageDefaults": [
+        "pvc",
+        "wpc",
+        "wpc",
+        "bwp"
+      ],
+      "options": [
+        {
+          "id": "pvc",
+          "label": "PVC door with frame",
+          "rate": 3500,
+          "low": 2800,
+          "high": 4500,
+          "online": {
+            "price": 2000,
+            "source": "IndiaMART (Deccan Doors)",
+            "url": "https://m.indiamart.com/impcat/pvc-bathroom-door.html",
+            "note": "7ft PVC bathroom door with frame Rs2,000/piece.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "wpc",
+          "label": "WPC door with frame",
+          "rate": 8000,
+          "low": 6500,
+          "high": 10000,
+          "online": {
+            "price": 5500,
+            "source": "IndiaMART (Dwellart)",
+            "url": "https://m.indiamart.com/impcat/wpc-bathroom-door.html",
+            "note": "WPC bathroom door with frame, hinged, Rs5,500/piece.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "bwp",
+          "label": "BWP flush, waterproof laminate",
+          "rate": 8500,
+          "low": 7000,
+          "high": 10000,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No listing found for BWP flush toilet door with waterproof laminate and frame. Plain BWP flush listed ~Rs90/sqft without laminate or frame.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "group": "Doors & windows",
+      "name": "Windows with grill (खिड़की), per sq ft",
+      "unit": "sqft",
+      "packageDefaults": [
+        "ms",
+        "alu",
+        "upvcl",
+        "fenesta"
+      ],
+      "options": [
+        {
+          "id": "ms",
+          "label": "MS frame + glass + MS grill",
+          "rate": 350,
+          "low": 300,
+          "high": 420,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No combined MS frame+glass+grill rate found. Grill fabrication alone Rs85/sqft (Varanasi) to Rs110-150/sqft.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "alu",
+          "label": "Aluminium domal sliding + MS grill",
+          "rate": 550,
+          "low": 450,
+          "high": 700,
+          "online": {
+            "price": 550,
+            "source": "IndiaMART (Ruaab Enterprises)",
+            "url": "https://m.indiamart.com/ruaabenterprises/window.html",
+            "note": "Domal aluminium sliding window Rs550/sqft (range Rs450-750). Grill not included.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "upvcl",
+          "label": "UPVC sliding, regional fabricator + grill",
+          "rate": 650,
+          "low": 450,
+          "high": 800,
+          "online": {
+            "price": 445,
+            "source": "IndiaMART (Lucknow seller)",
+            "url": "https://m.indiamart.com/bklko-lucknow/window.html",
+            "note": "uPVC sliding window Rs445/sqft, Lucknow; UP listings Rs350-570. Grill not included.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "fenesta",
+          "label": "Fenesta / Veka UPVC + grill",
+          "rate": 1000,
+          "low": 750,
+          "high": 1600,
+          "online": {
+            "price": 800,
+            "source": "IndiaMART (Sitapur UP seller)",
+            "url": "https://m.indiamart.com/impcat/upvc-windows.html",
+            "note": "Fenesta-branded uPVC window Rs800/sqft (Sitapur); guide puts Fenesta at Rs700-1,600. Grill not included.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "alusys",
+          "label": "Aluminium system profile",
+          "rate": 1300,
+          "low": 1000,
+          "high": 1800,
+          "online": {
+            "price": 1100,
+            "source": "IndiaMART (RJ Windows)",
+            "url": "https://m.indiamart.com/rj-windows",
+            "note": "Aluminium system window Rs1,100/sqft. Grill not included.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vent",
+      "group": "Doors & windows",
+      "name": "Toilet ventilator (रोशनदान) with exhaust fan",
+      "unit": "nos",
+      "packageDefaults": [
+        "v",
+        "v",
+        "v",
+        "v"
+      ],
+      "options": [
+        {
+          "id": "v",
+          "label": "Louvred ventilator + exhaust fan",
+          "rate": 4000,
+          "low": 3000,
+          "high": 5000,
+          "online": {
+            "price": 1699,
+            "source": "IndiaMART + Amazon",
+            "url": "https://m.indiamart.com/impcat/louver-windows.html",
+            "note": "Sum: aluminium louvered window Rs350/piece + Havells Ventil Air ZX 150mm exhaust fan Rs1,349 on Amazon (MRP Rs1,995). Excludes fixing and wiring.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "railing",
+      "group": "Doors & windows",
+      "name": "Stair and balcony railing",
+      "unit": "rft",
+      "packageDefaults": [
+        "ms",
+        "ss",
+        "ss",
+        "glass"
+      ],
+      "options": [
+        {
+          "id": "ms",
+          "label": "MS railing, enamel paint",
+          "rate": 900,
+          "low": 700,
+          "high": 1100,
+          "online": {
+            "price": 900,
+            "source": "IndiaMART (Widday Creation)",
+            "url": "https://m.indiamart.com/widdaycreation/ms-railing.html",
+            "note": "MS staircase railing Rs900/ft; finish not stated.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "ss",
+          "label": "SS 304 railing",
+          "rate": 1800,
+          "low": 1500,
+          "high": 2200,
+          "online": {
+            "price": 800,
+            "source": "IndiaMART (Espindecorx)",
+            "url": "https://m.indiamart.com/espindecorx",
+            "note": "SS 304 staircase railing, 3-4ft high, Rs800/ft. Listings Rs600-1,600/rft.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "glass",
+          "label": "Toughened glass + SS",
+          "rate": 3500,
+          "low": 2800,
+          "high": 4500,
+          "online": {
+            "price": 1680,
+            "source": "IndiaMART",
+            "url": "https://dir.indiamart.com/impcat/stainless-steel-balcony-railing.html",
+            "note": "SS + toughened glass railing Rs1,680/ft (MOQ 100ft). Listings Rs1,200-2,000/ft.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wire",
+      "group": "Services",
+      "name": "Electrical wires, per point",
+      "unit": "point",
+      "packageDefaults": [
+        "finolex",
+        "polycab",
+        "havells",
+        "kei"
+      ],
+      "options": [
+        {
+          "id": "finolex",
+          "label": "Finolex / Polycab FR",
+          "rate": 350,
+          "low": 350,
+          "high": 350,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No per-point brand rate found. Coil data: Finolex 1.5 sqmm 90m Rs 972/roll (IndiaMART dealer, undated). Needs metres per point to convert.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "polycab",
+          "label": "Polycab FRLS",
+          "rate": 500,
+          "low": 500,
+          "high": 500,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No per-point rate found. Polycab 1.0 sqmm 90m about Rs 1,515 with tax. Polycab FRLS 2.5 sqmm 90m Rs 4,500-5,600 (Aug 2026 article).",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "havells",
+          "label": "Havells Lifeline",
+          "rate": 750,
+          "low": 750,
+          "high": 750,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No per-point rate found. Havells HRFR 1.5 sqmm 90m retail Rs 3,397 (MRP Rs 5,345).",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "kei",
+          "label": "KEI / Polycab FR-LSH",
+          "rate": 1100,
+          "low": 1100,
+          "high": 1100,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No per-point rate found. KEI Homecab FR 1.5 sqmm 90m Rs 2,145.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "group": "Services",
+      "name": "Switches and sockets, per point",
+      "unit": "point",
+      "packageDefaults": [
+        "anchor",
+        "roma",
+        "myrius",
+        "arteor"
+      ],
+      "options": [
+        {
+          "id": "anchor",
+          "label": "Anchor Penta",
+          "rate": 200,
+          "low": 200,
+          "high": 200,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No per-point rate found. Anchor Penta 6A switch Rs 23-40/piece (B2B listings). Plates, boxes and sockets per point not priced.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "roma",
+          "label": "Anchor Roma / GM",
+          "rate": 350,
+          "low": 350,
+          "high": 350,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No per-point rate found. Anchor Roma 6A about Rs 35/piece, Roma Plus Rs 52.80.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "myrius",
+          "label": "Havells / Legrand Myrius",
+          "rate": 500,
+          "low": 500,
+          "high": 500,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No per-point rate found. Legrand Myrius 6A Rs 36-69/piece.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "arteor",
+          "label": "Legrand Arteor / Schneider",
+          "rate": 750,
+          "low": 750,
+          "high": 750,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No per-point rate found. Legrand Arteor 6A Rs 60-82/piece.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "elecl",
+      "group": "Services",
+      "name": "Conduit, boxes and electrician labour (बिजली फिटिंग), per point",
+      "unit": "point",
+      "packageDefaults": [
+        "s",
+        "s",
+        "s",
+        "s"
+      ],
+      "options": [
+        {
+          "id": "s",
+          "label": "PVC conduit, boxes and wiring labour",
+          "rate": 550,
+          "low": 550,
+          "high": 550,
+          "online": {
+            "price": 320,
+            "source": "Construction Estimator India",
+            "url": "https://constructionestimatorindia.com/?p=9009",
+            "note": "Light point labour Rs 280-360 (mid-range, Aug 2026); midpoint. Labour only: conduit and boxes are inside the Rs 220-320 per-point materials figure, not split out. Lucknow total per light point about Rs 480.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        }
+      ],
+      "kind": "fixed",
+      "section": "Labour contracts"
+    },
+    {
+      "id": "db",
+      "group": "Services",
+      "name": "Distribution board (MCB box), per floor",
+      "unit": "floor",
+      "packageDefaults": [
+        "basic",
+        "std",
+        "std",
+        "prem"
+      ],
+      "options": [
+        {
+          "id": "basic",
+          "label": "Regional DB + Anchor MCBs",
+          "rate": 6000,
+          "low": 5000,
+          "high": 8000,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No regional DB + Anchor MCB set price found.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "std",
+          "label": "Havells / Legrand DB with RCCB",
+          "rate": 12000,
+          "low": 10000,
+          "high": 15000,
+          "online": {
+            "price": 10650,
+            "source": "Construction Estimator India",
+            "url": "https://constructionestimatorindia.com/?p=9009",
+            "note": "8-12 way single-phase DB total Rs 8,800-12,500 (Aug 2026), midpoint; brand not specified. Havells 8-way TPN DB enclosure alone is Rs 5,671 on havells.com. RCCB Rs 2,020-3,400.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "prem",
+          "label": "Schneider / Legrand with RCBO and surge protection",
+          "rate": 20000,
+          "low": 16000,
+          "high": 25000,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No Schneider/Legrand RCBO + SPD set price found. 16-24 way DB is Rs 12,500-19,000 (Construction Estimator India), but that is a different spec.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "group": "Services",
+      "name": "Main cable, meter to DB (मेन लाइन), per floor",
+      "unit": "floor",
+      "packageDefaults": [
+        "local",
+        "brand",
+        "brand",
+        "brand"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Regional 6 sq mm copper, with conduit",
+          "rate": 4500,
+          "low": 3500,
+          "high": 5500,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        },
+        {
+          "id": "brand",
+          "label": "Polycab / Havells 6–10 sq mm FR",
+          "rate": 6500,
+          "low": 5500,
+          "high": 8000,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "earth",
+      "group": "Services",
+      "name": "Earthing",
+      "unit": "set",
+      "packageDefaults": [
+        "pipe",
+        "pipe",
+        "chem",
+        "chem"
+      ],
+      "options": [
+        {
+          "id": "pipe",
+          "label": "GI pipe earthing × 2",
+          "rate": 8000,
+          "low": 6000,
+          "high": 10000,
+          "online": {
+            "price": 7500,
+            "source": "HouseYog",
+            "url": "https://www.houseyog.com/blog/earthing-system-cost-in-india/",
+            "note": "GI pipe earth pit Rs 3,000-4,500 per pit (2025 article); midpoint Rs 3,750 x 2 pits.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "chem",
+          "label": "Chemical earthing × 2",
+          "rate": 16000,
+          "low": 12000,
+          "high": 20000,
+          "online": {
+            "price": 17000,
+            "source": "NoBroker forum",
+            "url": "https://www.nobroker.in/forum/how-much-does-it-cost-to-install-ground-wiring",
+            "note": "Chemical earthing Rs 7,000-10,000 per pit (forum, 2025); midpoint Rs 8,500 x 2 pits.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "group": "Services",
+      "name": "Light fittings and fans, per sq ft BUA",
+      "unit": "sqft",
+      "packageDefaults": [
+        "none",
+        "none",
+        "basic",
+        "prem"
+      ],
+      "options": [
+        {
+          "id": "none",
+          "label": "Not included (client supplies)",
+          "rate": 0,
+          "low": 0,
+          "high": 0,
+          "online": {
+            "price": 0,
+            "source": "n/a",
+            "note": "Not included; zero by definition.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "basic",
+          "label": "LED battens + Crompton / Usha fans",
+          "rate": 25,
+          "low": 20,
+          "high": 35,
+          "online": {
+            "price": 25.6,
+            "source": "Construction Estimator India",
+            "url": "https://constructionestimatorindia.com/?p=3308",
+            "note": "Worked example: 1,000 sqft house, 20 LED lights at Rs 800 + 8 fans at Rs 2,000 = Rs 25,600, so Rs 25.6/sqft.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "prem",
+          "label": "LED panels / downlights + BLDC fans",
+          "rate": 55,
+          "low": 45,
+          "high": 80,
+          "online": {
+            "price": 60,
+            "source": "Construction Estimator India",
+            "url": "https://constructionestimatorindia.com/?p=3308",
+            "note": "Fans + lights band is Rs 30-60/sqft; top of band used for premium. No BLDC or downlight brand pricing found.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cpvc",
+      "group": "Services",
+      "name": "Water pipes and fittings (CPVC), per toilet",
+      "unit": "toilet",
+      "packageDefaults": [
+        "local",
+        "supreme",
+        "astral",
+        "astral"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Regional CPVC",
+          "rate": 5000,
+          "low": 5000,
+          "high": 5000,
+          "online": {
+            "price": 1500,
+            "source": "studiomatrx (cost guide)",
+            "url": "https://www.studiomatrx.org/guides/bathroom-plumbing-cost-india",
+            "note": "Material only. The guide gives CPVC supply pipe and fittings for one bathroom as Rs 1,500-3,500 (15mm pipe Rs 70-130/m, fittings Rs 15-90 each). Low end used for generic/regional pipe; I assigned tiers to the range. Excludes labour, concealment and solvent (Rs 250-600 per bathroom).",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "supreme",
+          "label": "Supreme / Ashirvad CPVC",
+          "rate": 7000,
+          "low": 7000,
+          "high": 7000,
+          "online": {
+            "price": 2500,
+            "source": "studiomatrx (cost guide)",
+            "url": "https://www.studiomatrx.org/guides/bathroom-plumbing-cost-india",
+            "note": "Midpoint of the guide's Rs 1,500-3,500 per bathroom for CPVC supply material, used for Supreme/Ashirvad; I assigned tiers to the range. Cross-check: Supreme 3/4in SDR11 3m pipe is about Rs 136-190 a length on IndiaMART. Excludes labour and solvent.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "astral",
+          "label": "Astral / Finolex CPVC",
+          "rate": 8000,
+          "low": 8000,
+          "high": 8000,
+          "online": {
+            "price": 3500,
+            "source": "studiomatrx (cost guide)",
+            "url": "https://www.studiomatrx.org/guides/bathroom-plumbing-cost-india",
+            "note": "Top of the guide's Rs 1,500-3,500 per bathroom for CPVC supply material, used for Astral/Finolex; I assigned tiers to the range. Cross-check: Astral 3/4in SDR11 3m pipe is about Rs 170-350 a length on IndiaMART. Excludes labour and solvent.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "swr",
+      "group": "Services",
+      "name": "Drainage pipes (SWR), per toilet",
+      "unit": "toilet",
+      "packageDefaults": [
+        "local",
+        "supreme",
+        "astral",
+        "astral"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Regional PVC SWR",
+          "rate": 4000,
+          "low": 4000,
+          "high": 4000,
+          "online": {
+            "price": 1200,
+            "source": "studiomatrx (cost guide)",
+            "url": "https://www.studiomatrx.org/guides/bathroom-plumbing-cost-india",
+            "note": "Material only. The guide gives UPVC waste/soil material for one bathroom as Rs 1,200-3,000 (40-50mm Rs 90-170/m, 75-110mm Rs 230-520/m). Low end used for regional pipe; I assigned tiers to the range. Excludes floor trap and the share of the soil stack (Rs 6,000-18,000 per stack, split across bathrooms).",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "supreme",
+          "label": "Supreme SWR",
+          "rate": 6000,
+          "low": 6000,
+          "high": 6000,
+          "online": {
+            "price": 2100,
+            "source": "studiomatrx (cost guide)",
+            "url": "https://www.studiomatrx.org/guides/bathroom-plumbing-cost-india",
+            "note": "Midpoint of the guide's Rs 1,200-3,000 per bathroom for drainage material; I assigned tiers to the range. Excludes floor trap and the soil-stack share. Supreme 110mm SWR on IndiaMART is about Rs 398-520 a length, but quotes vary widely.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "astral",
+          "label": "Astral / Finolex SWR",
+          "rate": 7000,
+          "low": 7000,
+          "high": 7000,
+          "online": {
+            "price": 3000,
+            "source": "studiomatrx (cost guide)",
+            "url": "https://www.studiomatrx.org/guides/bathroom-plumbing-cost-india",
+            "note": "Top of the guide's Rs 1,200-3,000 per bathroom for drainage material; I assigned tiers to the range. Excludes floor trap and the soil-stack share.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "group": "Services",
+      "name": "Floor and gully traps (जाली), per trap",
+      "unit": "nos",
+      "packageDefaults": [
+        "pvc",
+        "pvc",
+        "ss",
+        "ss"
+      ],
+      "options": [
+        {
+          "id": "pvc",
+          "label": "PVC floor trap with jali",
+          "rate": 450,
+          "low": 350,
+          "high": 600,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        },
+        {
+          "id": "ss",
+          "label": "SS anti-cockroach trap",
+          "rate": 1200,
+          "low": 900,
+          "high": 1600,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rwp",
+      "group": "Services",
+      "name": "Rainwater pipes from roof (परनाला)",
+      "unit": "rft",
+      "packageDefaults": [
+        "local",
+        "brand",
+        "brand",
+        "brand"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Regional PVC 110 mm with clamps",
+          "rate": 110,
+          "low": 90,
+          "high": 130,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        },
+        {
+          "id": "brand",
+          "label": "Supreme / Astral 110 mm with clamps",
+          "rate": 160,
+          "low": 130,
+          "high": 190,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "drain",
+      "group": "Services",
+      "name": "Inspection chambers and drain line to septic (चेंबर)",
+      "unit": "set",
+      "packageDefaults": [
+        "brick",
+        "brick",
+        "pvc",
+        "pvc"
+      ],
+      "options": [
+        {
+          "id": "brick",
+          "label": "3 brick chambers with covers + 60 ft 110 mm line",
+          "rate": 18000,
+          "low": 14000,
+          "high": 24000,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        },
+        {
+          "id": "pvc",
+          "label": "PVC ready chambers + 60 ft 110 mm line",
+          "rate": 28000,
+          "low": 22000,
+          "high": 35000,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wc",
+      "group": "Services",
+      "name": "WC (Indian / English seat)",
+      "unit": "nos",
+      "packageDefaults": [
+        "ewc",
+        "cera",
+        "onepiece",
+        "wallhung"
+      ],
+      "options": [
+        {
+          "id": "indian",
+          "label": "Indian squat pan with PVC flush tank",
+          "rate": 4000,
+          "low": 4000,
+          "high": 4000,
+          "online": {
+            "price": 2400,
+            "source": "Asian Paints Bathsense + IndiaMART",
+            "url": "https://bathsense.asianpaints.com/products/sanware-flushing-systems/bathsense/water-closets/orissa_pan_pn02x.html",
+            "note": "Sum: Bathsense Orissa pan 20in Rs 1,950 (MRP incl. tax) + 10L PVC single-flush tank Rs 450 (IndiaMART) = 2,400. Hindware Orissa pan is Rs 2,270. Excludes the flush pipe.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "ewc",
+          "label": "Floor-mount western WC with cistern, Parryware / Hindware",
+          "rate": 8500,
+          "low": 8500,
+          "high": 8500,
+          "online": {
+            "price": 7821,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/parryware-sanitaryware.html",
+            "note": "Parryware Indus floor-mount coupled closet, white, Rs 7,821/pc (dealer listing). Cheaper option: Hindware Slick EWC with cistern and seat cover, Rs 3,968 at Chabsons (MRP 5,290).",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "cera",
+          "label": "Floor-mount western WC with cistern, Cera",
+          "rate": 10000,
+          "low": 10000,
+          "high": 10000,
+          "online": {
+            "price": 10288,
+            "source": "McCoy Mart",
+            "url": "https://mccoymart.com/buy/cera/commodes",
+            "note": "Cera Campbell two-piece EWC with soft-close seat, cistern and twin-flush fittings (P-trap), Rs 10,288 selling price incl. tax.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "onepiece",
+          "label": "One-piece western WC, Jaquar / Hindware",
+          "rate": 19000,
+          "low": 19000,
+          "high": 19000,
+          "online": {
+            "price": 16650,
+            "source": "Chabsons (Jaquar dealer)",
+            "url": "https://www.chabsons.com/collections/ewc-area-sanitary/products/ewc-one-pc-s-220mm-w-ftgs-w-s-cvr-jaquar-sware-white-solo-0x0-mm-0inchx0inch",
+            "note": "Jaquar Solo one-piece WC, S-trap 220mm, with seat cover: Rs 16,650 selling price (MRP 18,500). Range seen: Jaquar Continental rimless Rs 12,510; Hindware Olivia S220 Rs 15,600 (IndiaMART).",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "wallhung",
+          "label": "Wall-hung WC with concealed cistern, Jaquar / Kohler",
+          "rate": 39000,
+          "low": 39000,
+          "high": 39000,
+          "online": {
+            "price": 14292,
+            "source": "Chabsons (Jaquar dealer)",
+            "url": "https://www.chabsons.com/collections/newest-products/products/wall-hung-wc-w-soft-clsg-s-cover-jaquar-sware-white-continental-370x540-mm-14-8inchx21-6inch",
+            "note": "Sum: Jaquar Continental wall-hung WC with soft-close seat Rs 7,920 (MRP 8,800) + Jaquar slim concealed cistern with frame JCS-WHT-2400WS Rs 6,372 (MRP 7,080) = 14,292. Flush plate not confirmed as included. Kohler would cost more.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "basin",
+      "group": "Services",
+      "name": "Wash basin",
+      "unit": "nos",
+      "packageDefaults": [
+        "wall",
+        "ped",
+        "table",
+        "kohler"
+      ],
+      "options": [
+        {
+          "id": "wall",
+          "label": "Wall-hung basin, Parryware / Hindware",
+          "rate": 4000,
+          "low": 4000,
+          "high": 4000,
+          "online": {
+            "price": 1590,
+            "source": "McCoy Mart",
+            "url": "https://mccoymart.com/buy/hindware-prima-wall-hung-wash-basin-star-white",
+            "note": "Hindware Prima wall-hung basin 10128-SW, Rs 1,590 selling price (listing may be from 2025). The Hindware Classic corner basin had MRP Rs 2,100. Waste coupling and bottle trap not included.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "ped",
+          "label": "Basin with pedestal, Cera / Hindware",
+          "rate": 5500,
+          "low": 5500,
+          "high": 5500,
+          "online": {
+            "price": 3136,
+            "source": "Decure",
+            "url": "https://decure.in/products/cera-full-pedestal-semi-circle-shaped-white-wash-basin-cana-s2040119",
+            "note": "Cera Cana S2040119 full-pedestal basin, 550mm: Rs 3,136 incl. tax and delivery. Other Cera full-pedestal models are Rs 3,089-4,353; Cera Sandra is Rs 2,832 on Kolo.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "table",
+          "label": "Table-top basin, Jaquar / Hindware",
+          "rate": 10000,
+          "low": 10000,
+          "high": 10000,
+          "online": {
+            "price": 5850,
+            "source": "Chabsons (Jaquar dealer)",
+            "url": "https://www.chabsons.com/collections/newest-products/products/table-top-basin-jaquar-sware-white-kubix-600x440-mm-24inchx17-6inch",
+            "note": "Jaquar Kubix table-top basin 600x440: Rs 5,850 selling price (MRP 6,500). Range seen: Jaquar Aria Rs 3,402 to Laguna Rs 9,171.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "kohler",
+          "label": "Table-top basin, Kohler / Toto",
+          "rate": 20000,
+          "low": 20000,
+          "high": 20000,
+          "online": {
+            "price": 12751,
+            "source": "L&T SuFin",
+            "url": "https://lntsufin.com/product/kohler-wash-basin-76601in-0-kankara-vessel-table-top/16742-977",
+            "note": "Kohler Kankara vessel table-top 76601IN-0: Rs 12,751 (MRP about 17,001). Cheaper Kohler options: Conical Bell Rs 6,000-7,500; Chalice Round Rs 7,500 (Decure).",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bathacc",
+      "group": "Services",
+      "name": "Bathroom accessories (mirror, towel rod, soap dish, shelf)",
+      "unit": "set",
+      "packageDefaults": [
+        "basic",
+        "std",
+        "prem",
+        "prem"
+      ],
+      "options": [
+        {
+          "id": "basic",
+          "label": "Regional brand set",
+          "rate": 1500,
+          "low": 1500,
+          "high": 1500,
+          "online": {
+            "price": 1537,
+            "source": "Flipkart + IndiaMART",
+            "url": "https://www.flipkart.com/quxozo-stainless-steel-aluminium-bathroom-set/p/itm84fe460748714",
+            "note": "Sum: QUXOZO 6-piece SS/aluminium set (towel rod, towel ring, soap holder and more) Rs 713 on Flipkart + 18x24in frameless bevelled mirror Rs 824 (IndiaMART, Flair) = 1,537. No separate shelf priced.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "std",
+          "label": "Parryware / Cera set",
+          "rate": 2500,
+          "low": 2500,
+          "high": 2500,
+          "online": {
+            "price": 2625,
+            "source": "McCoy Mart + IndiaMART",
+            "url": "https://mccoymart.com/buy/cera-ormond-towel-rail-450-mm-18",
+            "note": "Sum: Cera Ormond SS towel rod 450mm Rs 1,165 + Cera Ormond soap dish Rs 636 + 18x24 mirror Rs 824 (IndiaMART) = 2,625. No Cera glass-shelf price found, so the shelf is not included.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "prem",
+          "label": "Jaquar set",
+          "rate": 6000,
+          "low": 6000,
+          "high": 6000,
+          "online": {
+            "price": 3781,
+            "source": "Chabsons + Moglix + IndiaMART",
+            "url": "https://www.chabsons.com/products/single-towel-rail-450mm-long-jaquar-faucets-chrome-continental-prime-accessories-0x450-mm-18inchx0inch",
+            "note": "Sum: Jaquar Continental Prime towel rail 450mm Rs 1,377 + Continental soap dish ACN-CHR-1131N Rs 607 (Chabsons) + Continental glass shelf ACN-CHR-1173 Rs 973 (Moglix) + 18x24 mirror Rs 824 (IndiaMART) = 3,781.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "taps",
+      "group": "Services",
+      "name": "Basin tap and wall mixer (टोंटी)",
+      "unit": "set",
+      "packageDefaults": [
+        "hind",
+        "cera",
+        "jaquar",
+        "grohe"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Budget brass brand",
+          "rate": 2800,
+          "low": 2800,
+          "high": 2800,
+          "online": {
+            "price": 3757,
+            "source": "Flipkart",
+            "url": "https://www.flipkart.com/prestige-smartbuy-prime-pillar-cock-conection-pipe-angle-set-faucet/p/itm3c672fb8e1e13",
+            "note": "Sum: Prestige Prime brass wall mixer with L-bend Rs 2,599 + Prestige SmartBuy Prime pillar cock set (with hose and angle cock) Rs 1,158 = 3,757 (Flipkart selling prices).",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "hind",
+          "label": "Hindware / Parryware",
+          "rate": 6000,
+          "low": 6000,
+          "high": 6000,
+          "online": {
+            "price": 5812,
+            "source": "Flipkart + Chabsons",
+            "url": "https://www.chabsons.com/products/wall-mixer-with-115mm-long-bend-pipe-hindware-faucets-polished-chrome-aspiro-0x0-mm-0inchx0inch",
+            "note": "Sum: Hindware Flora pillar tap F280001SCP Rs 1,170 (Flipkart) + Hindware Studio wall mixer with L-bend F690020CP Rs 4,642 (Chabsons; MRP 5,275) = 5,812.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "cera",
+          "label": "Cera",
+          "rate": 7500,
+          "low": 7500,
+          "high": 7500,
+          "online": {
+            "price": 4590,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/rajtek-solutions/wall-mixer.html",
+            "note": "Sum: Cera Victor pillar cock Rs 1,180 (IndiaMART, Rasik Hardware) + Cera Victor wall mixer F1015401 Rs 3,410 (IndiaMART, Rajtek) = 4,590. Dealer quotes.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "jaquar",
+          "label": "Jaquar Continental",
+          "rate": 13000,
+          "low": 13000,
+          "high": 13000,
+          "online": {
+            "price": 6450,
+            "source": "McCoy Mart",
+            "url": "https://mccoymart.com/buy/jaquar-continental-prime-wall-mixer-with-provision-for-overhead-shower-chrome",
+            "note": "Sum: Jaquar Continental Prime pillar cock Rs 1,350 + Continental Prime wall mixer with overhead-shower provision Rs 5,100 = 6,450 (incl. tax). Chabsons has the 2-way mixer at Rs 4,905.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "grohe",
+          "label": "Grohe / Kohler",
+          "rate": 30000,
+          "low": 30000,
+          "high": 30000,
+          "online": {
+            "price": 20938,
+            "source": "Chabsons (Grohe dealer)",
+            "url": "https://www.chabsons.com/collections/shower-area/products/eurosmart-2015-1-handle-bath-shower-mixer-exposed-grohe-chrome-g3-eurosmart-0x15-mm-0inchx0-6inch",
+            "note": "Sum: Grohe Eurosmart Cosmopolitan 2-hole wall-mount basin mixer 19381000 Rs 8,004 (MRP 13,800) + Eurosmart 2015 exposed bath/shower mixer 33300002 Rs 12,934 (MRP 22,300) = 20,938.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shower",
+      "group": "Services",
+      "name": "Shower, health faucet and angle valves",
+      "unit": "set",
+      "packageDefaults": [
+        "hind",
+        "cera",
+        "jaquar",
+        "grohe"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Budget brass brand",
+          "rate": 3200,
+          "low": 3200,
+          "high": 3200,
+          "online": {
+            "price": 1640,
+            "source": "Flipkart + IndiaMART",
+            "url": "https://flipkart.com/kamal-flt-set-2-angle-cock-faucet/p/itma659f03a385d6",
+            "note": "Sum: Prestige 6x6 SS overhead shower with 15in arm Rs 351 (Flipkart) + brass health faucet Rs 580 (IndiaMART, HMS) + KAMAL FLT brass angle cock, set of 2, Rs 709 (Flipkart) = 1,640.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "hind",
+          "label": "Hindware / Parryware",
+          "rate": 7000,
+          "low": 7000,
+          "high": 7000,
+          "online": {
+            "price": 4009,
+            "source": "Chabsons + Flipkart",
+            "url": "https://www.chabsons.com/collections/head-shower/products/overhead-shower-100-mm-with-150-mm-shower-arm-hindware-faucets-polished-chrome-shower-0x0-mm-0inchx0inch",
+            "note": "Sum: Hindware 100mm overhead shower with 150mm arm F160119CP Rs 1,936 (Chabsons) + Hindware health faucet F160188 Rs 449 (Flipkart) + 2 x Hindware Flora angle cock F280004 at Rs 812 (Flipkart) = 4,009.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "cera",
+          "label": "Cera",
+          "rate": 8500,
+          "low": 8500,
+          "high": 8500,
+          "online": {
+            "price": 3923,
+            "source": "Flipkart + McCoy Mart",
+            "url": "https://www.flipkart.com/cera-overhead-shower-head/p/itmfez9gzhbaszph",
+            "note": "Sum: Cera overhead shower kit (120mm head, 305mm arm and flange) Rs 1,199 (Flipkart) + Cera health faucet F9090903AB Rs 506 (Flipkart via price tracker) + 2 x Cera Crayon angle cock at Rs 1,109 (McCoy Mart) = 3,923.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "jaquar",
+          "label": "Jaquar Continental",
+          "rate": 15000,
+          "low": 15000,
+          "high": 15000,
+          "online": {
+            "price": 5445,
+            "source": "McCoy Mart + Chabsons",
+            "url": "https://mccoymart.com/buy/jaquar-single-flow-105-mm-round-overhead-shower-with-rubit-cleaning-system-chrome",
+            "note": "Sum: Jaquar single-flow 105mm overhead shower Rs 2,850 (McCoy) + Jaquar health faucet ALD-CHR-565 Rs 1,125 (Chabsons) + 2 x Continental Prime angular stop cock at Rs 735 (Chabsons) = 5,445. Shower arm may be extra.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        },
+        {
+          "id": "grohe",
+          "label": "Grohe / Kohler",
+          "rate": 35000,
+          "low": 35000,
+          "high": 35000,
+          "online": {
+            "price": 8816,
+            "source": "Chabsons (Grohe dealer)",
+            "url": "https://www.chabsons.com/products/new-tempesta-f-trigger-spray-set-grohe-chrome-g3-tempesta-0x15-mm-0inchx0-6inch",
+            "note": "Sum: Grohe Tempesta 100 head shower 26267001 Rs 3,161 + New Tempesta-F trigger spray set 26355IL0 Rs 2,987 + 2 x Grohe angle valve 22041001 chrome at Rs 1,334 = 8,816. Shower arm not included. A Tempesta 210/250 head would add Rs 5,000-11,000.",
+            "at": "2026-12-18"
+          },
+          "source": {
+            "name": "Rough share of the old combined price"
+          }
+        }
+      ]
+    },
+    {
+      "id": "geyser",
+      "group": "Services",
+      "name": "Geyser (गीजर), per toilet",
+      "unit": "nos",
+      "packageDefaults": [
+        "none",
+        "g15",
+        "g15",
+        "g25"
+      ],
+      "options": [
+        {
+          "id": "none",
+          "label": "Not included (point only, client buys)",
+          "rate": 0,
+          "low": 0,
+          "high": 0,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        },
+        {
+          "id": "g15",
+          "label": "15 L storage geyser, Racold / AO Smith / Bajaj",
+          "rate": 8500,
+          "low": 7000,
+          "high": 11000,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        },
+        {
+          "id": "g25",
+          "label": "25 L storage geyser, premium brand",
+          "rate": 14000,
+          "low": 11000,
+          "high": 18000,
+          "source": {
+            "name": "Rough estimate, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-19"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ksink",
+      "group": "Services",
+      "name": "Kitchen sink, taps and plumbing, per kitchen",
+      "unit": "kitchen",
+      "packageDefaults": [
+        "basic",
+        "std",
+        "std",
+        "prem"
+      ],
+      "options": [
+        {
+          "id": "basic",
+          "label": "SS sink (Nirali basic) + taps",
+          "rate": 8000,
+          "low": 6000,
+          "high": 10000,
+          "online": {
+            "price": 6673,
+            "source": "McCoy Mart + Flipkart",
+            "url": "https://mccoymart.com/buy/nirali-orbis-large-stainless-steel-kitchen-sink-glossy-24-x-18-x-85quot",
+            "note": "Sum: Nirali Orbis Large 24x18x8.5 SS sink with coupling Rs 6,200 (McCoy) + Prestige brass swan-neck sink tap Rs 473 (Flipkart) = 6,673. Waste pipe and angle valve not included.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "std",
+          "label": "Nirali / Futura sink + Jaquar tap",
+          "rate": 15000,
+          "low": 12000,
+          "high": 18000,
+          "online": {
+            "price": 8765,
+            "source": "McCoy Mart",
+            "url": "https://mccoymart.com/buy/jaquar-sink-cock-with-extended-swinging-spout",
+            "note": "Sum: Nirali Orbis Large 24x18 SS sink with coupling Rs 6,200 + Jaquar sink cock with extended swinging spout Rs 2,565 = 8,765. The sink is Rs 8,826 for the Nirali Grace anti-scratch model.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "prem",
+          "label": "Franke / Carysil quartz sink + pull-out tap",
+          "rate": 30000,
+          "low": 25000,
+          "high": 45000,
+          "online": {
+            "price": 20838,
+            "source": "McCoy Mart + Chabsons",
+            "url": "https://www.chabsons.com/products/s-l-pull-out-sink-mixer-t-m-w-pipes-maximus-carysil-chrome-maximus-0x15-mm-0inchx0-6inch",
+            "note": "Sum: Carysil Quartz Q320 single bowl 24x18x9 Rs 6,767 (McCoy) + Carysil Maximus single-lever pull-out sink mixer Rs 14,071 (Chabsons; MRP 15,990) = 20,838. Franke not priced.",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tank",
+      "group": "Services",
+      "name": "Overhead water tank (टंकी), per litre",
+      "unit": "litre",
+      "packageDefaults": [
+        "local",
+        "supreme",
+        "sintex",
+        "sintex"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "Regional 3-layer tank",
+          "rate": 4,
+          "low": 3,
+          "high": 5,
+          "online": {
+            "price": 4.8,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/sj-tradersvadodara",
+            "note": "1000L triple-layer plastic tank, listed at Rs 4.80/litre (Vadodara dealer). No UP-specific listing found.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "supreme",
+          "label": "Supreme / Ashirvad 3-layer",
+          "rate": 5.5,
+          "low": 5,
+          "high": 6.5,
+          "online": {
+            "price": 7,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/jariwala-trading",
+            "note": "Ashirvad Pure 3-layer 1000L at Rs 7,000/pc, so Rs 7.0/L (another dealer: Rs 7,002). No clear Supreme 1000L price found.",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "sintex",
+          "label": "Sintex / Vectus 4-layer",
+          "rate": 6.5,
+          "low": 5.8,
+          "high": 8,
+          "online": {
+            "price": 11,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/shreeentpgujarat",
+            "note": "Vectus Cool 4-layer tank at Rs 11/litre (1000L about Rs 11,000; a price tracker also shows Rs 11,000 for Vectus Gold 4-layer). Sintex Tatva 4-layer 1000L is Rs 17,500 (Rs 17.5/L, Hyderabad dealer, Jul 2026).",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ceiling",
+      "group": "Interiors",
+      "name": "False ceiling",
+      "unit": "sqft",
+      "packageDefaults": [
+        "gyp",
+        "gyp",
+        "gyp",
+        "cove"
+      ],
+      "options": [
+        {
+          "id": "pvc",
+          "label": "PVC panel ceiling",
+          "rate": 60,
+          "low": 54,
+          "high": 70,
+          "online": {
+            "price": 80,
+            "source": "Comaron",
+            "url": "https://www.comaron.com/blog/false-ceiling-cost-per-sq-ft-india-2026-pop-gypsum-pvc-rate-guide",
+            "note": "PVC ceiling Delhi NCR Rs 60-100/sqft installed (material+basic labour), midpoint; GST not stated. IndiaMART panel-only ~Rs 55/sqft",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "pop",
+          "label": "POP false ceiling",
+          "rate": 75,
+          "low": 65,
+          "high": 95,
+          "online": {
+            "price": 68,
+            "source": "Comaron",
+            "url": "https://www.comaron.com/blog/false-ceiling-cost-per-sq-ft-india-2026-pop-gypsum-pvc-rate-guide",
+            "note": "POP ceiling Delhi NCR Rs 50-85/sqft installed, midpoint; GST not stated",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "gyp",
+          "label": "Gypsum board (Gyproc) false ceiling",
+          "rate": 95,
+          "low": 77,
+          "high": 130,
+          "online": {
+            "price": 102,
+            "source": "Comaron",
+            "url": "https://www.comaron.com/blog/false-ceiling-cost-per-sq-ft-india-2026-pop-gypsum-pvc-rate-guide",
+            "note": "Gypsum ceiling Delhi NCR Rs 80-125/sqft installed, midpoint; GST not stated",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "cove",
+          "label": "Designer gypsum with cove and profile",
+          "rate": 150,
+          "low": 110,
+          "high": 250,
+          "online": {
+            "price": 175,
+            "source": "Studio Matrx",
+            "url": "https://www.studiomatrx.org/guides/false-ceiling-cost-guide-india",
+            "note": "Single-cove gypsum/POP ceiling Rs 140-210/sqft installed (metro baseline), midpoint; guide says tier-2 towns 10-20% lower; cove LED/channel extra per rft",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "modkit",
+      "group": "Interiors",
+      "name": "Modular kitchen, per sq ft of cabinet",
+      "unit": "sqft",
+      "packageDefaults": [
+        "hdhmr",
+        "bwp",
+        "bwp",
+        "acrylic"
+      ],
+      "options": [
+        {
+          "id": "hdhmr",
+          "label": "HDHMR + laminate",
+          "rate": 1100,
+          "low": 900,
+          "high": 1300,
+          "online": {
+            "price": 1275,
+            "source": "Greater Noida modular kitchen pricing guide 2026",
+            "url": "https://greaternoidamodularkitcheninteriors.com/?p=2384",
+            "note": "HDHMR plain + 0.8mm laminate, per sqft cabinet front area, Hettich fittings; prelam HDHMR Rs 1175; excl. countertop/appliances",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "bwp",
+          "label": "BWP ply + laminate",
+          "rate": 1500,
+          "low": 1300,
+          "high": 1800,
+          "online": {
+            "price": 1400,
+            "source": "Greater Noida modular kitchen pricing guide 2026",
+            "url": "https://greaternoidamodularkitcheninteriors.com/?p=2384",
+            "note": "BWP ply carcass + laminate shutters, per sqft cabinet front area; excl. countertop/appliances",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "acrylic",
+          "label": "BWP ply + acrylic",
+          "rate": 2200,
+          "low": 1800,
+          "high": 2800,
+          "online": {
+            "price": 1550,
+            "source": "Greater Noida modular kitchen pricing guide 2026",
+            "url": "https://greaternoidamodularkitcheninteriors.com/?p=2384",
+            "note": "BWP ply + PU acrylic shutters, per sqft cabinet front area; metro design firms quote Rs 2500-3500",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "pu",
+          "label": "PU / lacquer finish",
+          "rate": 2800,
+          "low": 2400,
+          "high": 3500,
+          "online": {
+            "price": 2000,
+            "source": "Greater Noida modular kitchen pricing guide 2026",
+            "url": "https://greaternoidamodularkitcheninteriors.com/?p=2384",
+            "note": "BWP ply + PU painted shutters, per sqft cabinet front area; metro firms quote Rs 4000-6000",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wardrobe",
+      "group": "Interiors",
+      "name": "Wardrobe, per sq ft of shutter face",
+      "unit": "sqft",
+      "packageDefaults": [
+        "lam",
+        "lam",
+        "lam",
+        "acr"
+      ],
+      "options": [
+        {
+          "id": "lam",
+          "label": "Ply + laminate",
+          "rate": 1200,
+          "low": 1000,
+          "high": 1500,
+          "online": {
+            "price": 1500,
+            "source": "WoodenStreet blog",
+            "url": "https://www.woodenstreet.com/blog/almirah-prices",
+            "note": "Laminate wardrobe Rs 1200-1800/sqft (2026), midpoint; area basis not stated (assumed front area)",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "acr",
+          "label": "Ply + acrylic",
+          "rate": 1800,
+          "low": 1500,
+          "high": 2200,
+          "online": {
+            "price": 2500,
+            "source": "WoodenStreet blog",
+            "url": "https://www.woodenstreet.com/blog/almirah-prices",
+            "note": "Acrylic wardrobe Rs 2000-3000/sqft (2026), midpoint",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "ven",
+          "label": "Veneer / PU",
+          "rate": 2500,
+          "low": 2000,
+          "high": 3200,
+          "online": {
+            "price": 3500,
+            "source": "WoodenStreet blog",
+            "url": "https://www.woodenstreet.com/blog/almirah-prices",
+            "note": "PU wardrobe Rs 2500-4500/sqft, midpoint; veneer not listed (HomeTriangle: veneer 'above Rs 2000')",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bwall",
+      "group": "Outside",
+      "name": "Boundary wall (चहारदीवारी), per rft at 5 ft",
+      "unit": "rft",
+      "packageDefaults": [
+        "half",
+        "full",
+        "full",
+        "full"
+      ],
+      "options": [
+        {
+          "id": "half",
+          "label": "4½″ brick with 9″ pillars every 10 ft",
+          "rate": 1100,
+          "low": 900,
+          "high": 1300,
+          "online": {
+            "price": 950,
+            "source": "HouseYog",
+            "url": "https://www.houseyog.com/blog/boundary-wall-construction-cost-india/",
+            "note": "4.5in brick boundary wall Rs 800-1100/rft at standard 5-6 ft, midpoint; basic plaster included, paint excluded",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "full",
+          "label": "9″ brick with RCC posts and coping",
+          "rate": 1800,
+          "low": 1500,
+          "high": 2200,
+          "online": {
+            "price": 1350,
+            "source": "HouseYog",
+            "url": "https://www.houseyog.com/blog/boundary-wall-construction-cost-india/",
+            "note": "9in brick boundary wall Rs 1200-1500/rft at 5-6 ft, midpoint; paint excluded",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "precast",
+          "label": "Precast RCC panel wall",
+          "rate": 900,
+          "low": 700,
+          "high": 1100,
+          "online": {
+            "price": 420,
+            "source": "TradeIndia (Gorakhpur seller)",
+            "url": "https://www.tradeindia.com/products/rcc-compound-wall-9877252.html",
+            "note": "Shubham Readymix Gorakhpur RCC compound wall Rs 84/sqft x 5 ft = Rs 420/rft; UP IndiaMART sellers Rs 65-95/sqft; likely supply+erection, MOQ 1000 sqft; no plaster/paint. HouseYog gives Rs 1200-2500/rft",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gate",
+      "group": "Outside",
+      "name": "Main gate, per sq ft",
+      "unit": "sqft",
+      "packageDefaults": [
+        "ms",
+        "slide",
+        "slide",
+        "ss"
+      ],
+      "options": [
+        {
+          "id": "ms",
+          "label": "MS swing gate, pipe and sheet",
+          "rate": 450,
+          "low": 380,
+          "high": 550,
+          "online": {
+            "price": 450,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/gate-fabrication-services.html",
+            "note": "8 ft MS main gate listing Rs 450/sqft; MS gate listings cluster Rs 400-650/sqft",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "slide",
+          "label": "MS sliding / bi-fold gate with track",
+          "rate": 650,
+          "low": 550,
+          "high": 800,
+          "online": {
+            "price": 550,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/metal-gate.html",
+            "note": "Indian Steel, Lucknow: MS sliding gate 1800x3600mm Rs 550/sqft; track/installation not stated",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "ss",
+          "label": "SS 304 gate",
+          "rate": 1800,
+          "low": 1500,
+          "high": 2300,
+          "online": {
+            "price": 1400,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/impcat/steel-gate.html",
+            "note": "Lucknow fabricator SS hinged gate Rs 1400/sqft (grade not stated); SS304 listings elsewhere Rs 1050-1650/sqft",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "septic",
+      "group": "Outside",
+      "name": "Septic tank and soak pit (सोख्ता)",
+      "unit": "set",
+      "packageDefaults": [
+        "brick",
+        "brick",
+        "brick",
+        "brick"
+      ],
+      "options": [
+        {
+          "id": "brick",
+          "label": "Brick 2-chamber tank for 8–10 users + soak pit",
+          "rate": 95000,
+          "low": 75000,
+          "high": 120000,
+          "online": {
+            "price": 82500,
+            "source": "HouseYog",
+            "url": "https://www.houseyog.com/blog/septic-tank-construction-cost-india/",
+            "note": "Standard residential tank + soak pit Rs 75,000-90,000 (2026), midpoint; RCC basis, no user count; brick 10-user specific not found",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "prefab",
+          "label": "Prefab PVC / FRP bio-septic + soak pit",
+          "rate": 70000,
+          "low": 55000,
+          "high": 90000,
+          "online": {
+            "price": 68000,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/eagle-eye-composite",
+            "note": "Eagle Eye Composite 3000 L FRP bio septic tank Rs 68,000/piece, tank only; soak pit and installation extra. 1000 L bio-digester ~Rs 18,000",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bore",
+      "group": "Outside",
+      "name": "Bore drilling (बोरिंग) with casing pipe, per ft",
+      "unit": "ft",
+      "packageDefaults": [
+        "alluvial",
+        "alluvial",
+        "alluvial",
+        "alluvial"
+      ],
+      "options": [
+        {
+          "id": "alluvial",
+          "label": "Alluvial soil (UP plains), PVC casing",
+          "rate": 150,
+          "low": 100,
+          "high": 200,
+          "online": {
+            "price": 100,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/podar-borewell",
+            "note": "Podar Borewell drilling Rs 100/ft; casing not clearly included; no UP-specific rate found",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "hard",
+          "label": "Hard strata or deep bore",
+          "rate": 250,
+          "low": 200,
+          "high": 350,
+          "online": {
+            "price": 175,
+            "source": "Studio Matrx",
+            "url": "https://www.studiomatrx.org/guides/borewell-plumbing-cost-india",
+            "note": "6in bore 700-1000 ft Rs 130-220/ft, midpoint; PVC casing extra Rs 300-650/ft for top 20-60 ft",
+            "at": "2026-12-18"
+          }
+        }
+      ],
+      "kind": "fixed",
+      "section": "Services and fees"
+    },
+    {
+      "id": "pump",
+      "group": "Outside",
+      "name": "Submersible pump set",
+      "unit": "set",
+      "packageDefaults": [
+        "local",
+        "crompton",
+        "crompton",
+        "texmo"
+      ],
+      "options": [
+        {
+          "id": "local",
+          "label": "1 HP regional brand",
+          "rate": 12000,
+          "low": 9500,
+          "high": 15000,
+          "online": {
+            "price": 9500,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/preetiboringworks",
+            "note": "Preeti Boring Works, Lucknow: 1 HP submersible pumpset Rs 9,500/piece, brand unspecified",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "crompton",
+          "label": "Crompton / CRI / Kirloskar 1 HP",
+          "rate": 18000,
+          "low": 15000,
+          "high": 22000,
+          "online": {
+            "price": 14500,
+            "source": "Flipkart",
+            "url": "https://www.flipkart.com/crompton-submersible-water-pump-4v-oil-filled-10-stage/p/itmbded29ea18e1f",
+            "note": "Crompton 4V oil-filled 10-stage 1 HP selling price; 4W10BU1AU MRP Rs 15,875 (Flipkart Rs 11,469, sold out)",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "texmo",
+          "label": "Texmo / Kirloskar 1.5 HP",
+          "rate": 24000,
+          "low": 20000,
+          "high": 28000,
+          "online": {
+            "price": 16000,
+            "source": "IndiaMART",
+            "url": "https://m.indiamart.com/shreebalajielectricalsworks-nasirabad/?pos=3",
+            "note": "Texmo Taro 1.5 HP borewell submersible Rs 16,000/piece (Rajasthan dealer)",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pumpacc",
+      "group": "Outside",
+      "name": "Pump cable, delivery pipe, panel, per ft of depth",
+      "unit": "ft",
+      "packageDefaults": [
+        "s",
+        "s",
+        "s",
+        "s"
+      ],
+      "options": [
+        {
+          "id": "s",
+          "label": "Cable + HDPE pipe + starter",
+          "rate": 90,
+          "low": 70,
+          "high": 120,
+          "online": {
+            "price": 44,
+            "source": "Moglix + IndiaMART",
+            "url": "https://www.moglix.com/polycab-25-sqmm-3-core-copper-pvc-insulated-flat-submersible-cable-length-50-m/mp/msne9j8e3rxr9d",
+            "note": "Polycab 2.5 sqmm 3-core flat cable Rs 5,260/50 m = Rs 105/m = Rs 32/ft, plus 1.25in HDPE Rs 39/m (Darshan Pipe, IndiaMART) = Rs 12/ft; starter/panel NOT included",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conn",
+      "group": "Outside",
+      "name": "Electricity connection (UPPCL meter)",
+      "unit": "set",
+      "packageDefaults": [
+        "1ph",
+        "1ph",
+        "3ph",
+        "3ph"
+      ],
+      "options": [
+        {
+          "id": "1ph",
+          "label": "Single phase 2–3 kW, meter and service cable",
+          "rate": 12000,
+          "low": 8000,
+          "high": 15000,
+          "online": {
+            "price": 5500,
+            "source": "Hindusthan Samachar",
+            "url": "https://english.hindusthansamachar.in//Encyc/2026/1/1/Connections-provided-via-fixed-charge.php",
+            "note": "New UP Cost Data Book (Jan 2026): 2 kW domestic within 100 m lump sum Rs 5,500 incl. security deposit + smart meter (Rs 7,555 at 300 m); service cable/meter board self-supplied",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "3ph",
+          "label": "Three phase 5–7 kW",
+          "rate": 28000,
+          "low": 20000,
+          "high": 35000,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No 5-7 kW total found; only 3-phase smart meter Rs 4,100 (thedailyjagran) known",
+            "at": "2026-12-18"
+          }
+        }
+      ],
+      "kind": "fixed",
+      "section": "Services and fees"
+    },
+    {
+      "id": "soil",
+      "group": "Outside",
+      "name": "Plot soil filling (मिट्टी भराई)",
+      "unit": "cft",
+      "packageDefaults": [
+        "earth",
+        "earth",
+        "earth",
+        "earth"
+      ],
+      "options": [
+        {
+          "id": "earth",
+          "label": "Earth filling, rammed",
+          "rate": 15,
+          "low": 12,
+          "high": 20,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No usable UP rate; IndiaMART earth-filling listings erratic (Rs 8 to Rs 2000/cft)",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "sand",
+          "label": "Sand filling",
+          "rate": 28,
+          "low": 22,
+          "high": 35,
+          "online": {
+            "price": null,
+            "source": "Not found online",
+            "note": "No filling-sand rate for UP found; river (construction) sand Rs 55-85/cft nationally is not filling sand",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pave",
+      "group": "Outside",
+      "name": "Parking paving",
+      "unit": "sqft",
+      "packageDefaults": [
+        "pcc",
+        "paver",
+        "paver",
+        "tile"
+      ],
+      "options": [
+        {
+          "id": "pcc",
+          "label": "PCC 3″ with trowel finish",
+          "rate": 60,
+          "low": 50,
+          "high": 75,
+          "online": {
+            "price": 55,
+            "source": "HouseYog",
+            "url": "https://www.houseyog.com/blog/foundation-construction-cost-india/",
+            "note": "PCC bed Rs 45-65/sqft (2025 guide), midpoint; thickness not stated, trowel finish not specified",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "paver",
+          "label": "80 mm interlocking pavers",
+          "rate": 110,
+          "low": 90,
+          "high": 140,
+          "online": {
+            "price": 100,
+            "source": "InfraLens",
+            "url": "https://infralens.in/rate-analysis/paver-block-80mm",
+            "note": "80mm paver on sand bed Rs 789-1353/sqm Delhi = Rs 73-126/sqft, midpoint; Studio Matrx gives Rs 45-85/sqft",
+            "at": "2026-12-18"
+          }
+        },
+        {
+          "id": "tile",
+          "label": "Outdoor tiles on PCC",
+          "rate": 130,
+          "low": 110,
+          "high": 160,
+          "online": {
+            "price": 155,
+            "source": "Studio Matrx",
+            "url": "https://www.studiomatrx.org/guides/home-parking-flooring-india",
+            "note": "Heavy-duty anti-skid vitrified parking tiles on PCC base Rs 90-220/sqft installed, midpoint; cement parking tiles material-only Rs 21-35/sqft",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wmason",
+      "group": "Structure",
+      "name": "Mason (मिस्त्री)",
+      "unit": "day",
+      "kind": "fixed",
+      "section": "Daily wages",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Daily wage, Deoria / Gorakhpur",
+          "rate": 750,
+          "low": 750,
+          "high": 750,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "whelper",
+      "group": "Structure",
+      "name": "Helper (बेलदार)",
+      "unit": "day",
+      "kind": "fixed",
+      "section": "Daily wages",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Daily wage",
+          "rate": 450,
+          "low": 450,
+          "high": 450,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wcarp",
+      "group": "Structure",
+      "name": "Shuttering carpenter (सेंटरिंग मिस्त्री)",
+      "unit": "day",
+      "kind": "fixed",
+      "section": "Daily wages",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Daily wage",
+          "rate": 750,
+          "low": 750,
+          "high": 750,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wbar",
+      "group": "Structure",
+      "name": "Bar bender (सरिया मिस्त्री)",
+      "unit": "day",
+      "kind": "fixed",
+      "section": "Daily wages",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Daily wage",
+          "rate": 700,
+          "low": 700,
+          "high": 700,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "welec",
+      "group": "Structure",
+      "name": "Electrician",
+      "unit": "day",
+      "kind": "fixed",
+      "section": "Daily wages",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Daily wage",
+          "rate": 700,
+          "low": 700,
+          "high": 700,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wplumb",
+      "group": "Structure",
+      "name": "Plumber",
+      "unit": "day",
+      "kind": "fixed",
+      "section": "Daily wages",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Daily wage",
+          "rate": 700,
+          "low": 700,
+          "high": 700,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wpaint",
+      "group": "Structure",
+      "name": "Painter",
+      "unit": "day",
+      "kind": "fixed",
+      "section": "Daily wages",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Daily wage",
+          "rate": 650,
+          "low": 650,
+          "high": 650,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wtile",
+      "group": "Structure",
+      "name": "Tile fixer (टाइल मिस्त्री)",
+      "unit": "day",
+      "kind": "fixed",
+      "section": "Daily wages",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Daily wage",
+          "rate": 800,
+          "low": 800,
+          "high": 800,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "emixer",
+      "group": "Structure",
+      "name": "Concrete mixer (मिक्सचर मशीन)",
+      "unit": "day",
+      "kind": "fixed",
+      "section": "Equipment hire",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Hire per day, diesel extra",
+          "rate": 1500,
+          "low": 1500,
+          "high": 1500,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "evib",
+      "group": "Structure",
+      "name": "Needle vibrator",
+      "unit": "day",
+      "kind": "fixed",
+      "section": "Equipment hire",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Hire per day",
+          "rate": 500,
+          "low": 500,
+          "high": 500,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ejcb",
+      "group": "Structure",
+      "name": "JCB excavator",
+      "unit": "hour",
+      "kind": "fixed",
+      "section": "Equipment hire",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Hire per hour with operator",
+          "rate": 1100,
+          "low": 1100,
+          "high": 1100,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ttrolley",
+      "group": "Structure",
+      "name": "Tractor-trolley trip, local",
+      "unit": "trip",
+      "kind": "fixed",
+      "section": "Transport",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Sand, bricks or gitti, within about 10 km",
+          "rate": 1000,
+          "low": 1000,
+          "high": 1000,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ttruck",
+      "group": "Structure",
+      "name": "Truck trip from Gorakhpur",
+      "unit": "trip",
+      "kind": "fixed",
+      "section": "Transport",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "Steel or cement, 6-wheeler",
+          "rate": 4000,
+          "low": 4000,
+          "high": 4000,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ttanker",
+      "group": "Structure",
+      "name": "Water tanker",
+      "unit": "trip",
+      "kind": "fixed",
+      "section": "Transport",
+      "ref": true,
+      "packageDefaults": [
+        "r",
+        "r",
+        "r",
+        "r"
+      ],
+      "options": [
+        {
+          "id": "r",
+          "label": "For curing when there is no bore yet",
+          "rate": 600,
+          "low": 600,
+          "high": 600,
+          "source": {
+            "name": "Rough guess, please check locally"
+          },
+          "online": {
+            "price": null,
+            "source": "Not looked up yet",
+            "at": "2026-12-18"
+          }
+        }
+      ]
+    }
+  ],
+  "modelDefaults": {
+    "sCement": 0.37,
+    "sMorang": 0.8,
+    "sSand": 0.55,
+    "sGitti": 0.8,
+    "bricks": 11,
+    "sSteel": [
+      3,
+      2.9,
+      3.1,
+      3.4,
+      3.7
+    ],
+    "fCement": 0.16,
+    "fMorang": 0.25,
+    "fSand": 0.15,
+    "fGitti": 0.78,
+    "fSteel": [
+      1.1,
+      1.5,
+      2,
+      2.5,
+      3
+    ],
+    "fFac": [
+      0.85,
+      1,
+      1.2,
+      1.4,
+      1.6
+    ],
+    "fillH": 1.25,
+    "floorTile": 0.7,
+    "intPaint": 3.9,
+    "winRatio": 0.1,
+    "ptsPer": 20,
+    "mumty": 120,
+    "months": [
+      5,
+      8,
+      11,
+      14,
+      17
+    ],
+    "salary": 25000,
+    "sites": 2,
+    "oh": 3,
+    "design": 10,
+    "cont": 3,
+    "margin": 12,
+    "gst": 18,
+    "gstOn": 1
+  },
+  "modelSettingDocs": [
+    {
+      "key": "sCement",
+      "label": "Cement, bags per sq ft BUA",
+      "note": "Superstructure: columns, beams, slabs, brick mortar, plaster, floor screed"
+    },
+    {
+      "key": "sMorang",
+      "label": "Morang, cft per sq ft BUA",
+      "note": "Concrete and external plaster"
+    },
+    {
+      "key": "sSand",
+      "label": "Fine sand, cft per sq ft BUA",
+      "note": "Masonry mortar, internal plaster"
+    },
+    {
+      "key": "sGitti",
+      "label": "Gitti, cft per sq ft BUA",
+      "note": "Concrete above plinth"
+    },
+    {
+      "key": "bricks",
+      "label": "Bricks per sq ft BUA",
+      "note": "9″ outer and 4½″ inner walls, parapet"
+    },
+    {
+      "key": "sSteel",
+      "label": "Steel, kg per sq ft BUA, for G … G+4",
+      "note": "Columns grow with floors"
+    },
+    {
+      "key": "fCement",
+      "label": "Foundation cement, bags per sq ft plinth",
+      "note": "Footings, plinth beams, PCC (G+1 baseline)"
+    },
+    {
+      "key": "fMorang",
+      "label": "Foundation morang, cft per sq ft plinth",
+      "note": ""
+    },
+    {
+      "key": "fSand",
+      "label": "Foundation fine sand, cft per sq ft plinth",
+      "note": ""
+    },
+    {
+      "key": "fGitti",
+      "label": "Foundation gitti, cft per sq ft plinth",
+      "note": ""
+    },
+    {
+      "key": "fSteel",
+      "label": "Foundation steel, kg per sq ft plinth, G … G+4",
+      "note": "Bigger footings carry more floors"
+    },
+    {
+      "key": "fFac",
+      "label": "Foundation size factor, G … G+4",
+      "note": "Scales foundation concrete with floors"
+    },
+    {
+      "key": "fillH",
+      "label": "Plinth filling height (ft)",
+      "note": "Ground to floor level, less floor thickness"
+    },
+    {
+      "key": "floorTile",
+      "label": "Floor tile area per sq ft BUA",
+      "note": "Rooms only: walls, wet areas and stairs excluded"
+    },
+    {
+      "key": "intPaint",
+      "label": "Interior paint area per sq ft BUA",
+      "note": "Walls both sides + ceilings, less openings"
+    },
+    {
+      "key": "winRatio",
+      "label": "Window area per sq ft BUA",
+      "note": "About 10% of floor area for daylight"
+    },
+    {
+      "key": "ptsPer",
+      "label": "Sq ft per electrical point",
+      "note": "20 means 50 points per 1,000 sq ft"
+    },
+    {
+      "key": "mumty",
+      "label": "Stair room area (sq ft)",
+      "note": "Added to BUA when ticked"
+    },
+    {
+      "key": "months",
+      "label": "Project months, G … G+4",
+      "note": "Add 1 month when foundation is included"
+    },
+    {
+      "key": "salary",
+      "label": "Supervisor salary ₹ per month",
+      "note": "UP civil supervisors average about ₹24,500"
+    },
+    {
+      "key": "sites",
+      "label": "Sites per supervisor",
+      "note": "Nearby sites can share one supervisor"
+    },
+    {
+      "key": "oh",
+      "label": "Site overheads % of direct cost",
+      "note": "Water, power, tools, transport, insurance, 1% labour cess"
+    },
+    {
+      "key": "design",
+      "label": "Design ₹ per sq ft BUA",
+      "note": "Architectural + structural drawings"
+    },
+    {
+      "key": "cont",
+      "label": "Contingency %",
+      "note": "Price movement during the build"
+    },
+    {
+      "key": "margin",
+      "label": "Margin %",
+      "note": "Your profit"
+    },
+    {
+      "key": "gst",
+      "label": "GST %",
+      "note": "Confirm rate with your CA"
+    },
+    {
+      "key": "gstOn",
+      "label": "Add GST (1 yes, 0 no)",
+      "note": ""
+    }
+  ],
+  "research": [
+    {
+      "group": "Materials",
+      "items": [
+        {
+          "id": "cement",
+          "title": "Cement: delivered price per bag from 3 dealers for each brand (PPC and OPC 53)",
+          "detail": "UltraTech, ACC, Ambuja, Shree, regional brands; credit days; unloading"
+        },
+        {
+          "id": "steel",
+          "title": "Steel: price per kg for 8, 10, 12, 16 mm from 3 dealers per brand",
+          "detail": "Tata Tiscon, JSW, Jindal, SAIL, Kamdhenu; check weight per bar, ISI mark"
+        },
+        {
+          "id": "bricks",
+          "title": "Bricks: price per 1,000 delivered from 3 kilns, by class",
+          "detail": "1st / 2nd class, fly-ash, AAC per cft"
+        },
+        {
+          "id": "aggr",
+          "title": "Morang, local sand, gitti: price per trolley / truck, converted to cft",
+          "detail": "Measure a trolley once to know its real cft"
+        },
+        {
+          "id": "tiles",
+          "title": "Tiles: dealer price per sq ft for 2×2, 2×4, 1×2 wall, anti-skid by brand",
+          "detail": "Kajaria, Somany, Simpolo, Johnson, Morbi; box coverage; dealer discount on MRP"
+        },
+        {
+          "id": "sanit",
+          "title": "Sanitary ware and CP fittings: dealer discount on MRP list",
+          "detail": "Parryware, Hindware, Cera, Jaquar, Kohler; usual discount 25–40% on MRP"
+        },
+        {
+          "id": "elec",
+          "title": "Wires, switches, MCBs: price per 90 m coil and per module",
+          "detail": "Polycab, Havells, Finolex, KEI, RR; Anchor, Legrand, GM, Schneider"
+        },
+        {
+          "id": "plumb",
+          "title": "Pipes and fittings: CPVC, UPVC, SWR per length; fittings kit per toilet",
+          "detail": "Astral, Supreme, Ashirvad, Finolex"
+        },
+        {
+          "id": "paint",
+          "title": "Paint: price per litre and coverage, putty per bag",
+          "detail": "Asian, Berger, Nerolac, Dulux, Birla putty"
+        },
+        {
+          "id": "timber",
+          "title": "Timber per cft from 2 saw mills: sal, sheesham, teak (Ghana / CP / Burma), mango",
+          "detail": "Ask for seasoned wood and moisture %; cost one standard frame"
+        },
+        {
+          "id": "doors",
+          "title": "Flush doors per sq ft, WPC / PVC doors, door hardware sets",
+          "detail": "Greenply, Century, local; Godrej / Dorset hardware"
+        },
+        {
+          "id": "windows",
+          "title": "Window fabricators: rate per sq ft with glass and grill",
+          "detail": "MS, aluminium, regional UPVC, Fenesta / Veka"
+        },
+        {
+          "id": "tanks",
+          "title": "Water tanks per litre and pumps per set",
+          "detail": "Sintex, Vectus, Supreme; Crompton, Kirloskar, CRI, Texmo"
+        },
+        {
+          "id": "wp",
+          "title": "Waterproofing applicators: rate per sq ft with warranty",
+          "detail": "Dr Fixit, Asian SmartCare, membrane contractors"
+        },
+        {
+          "id": "int",
+          "title": "Interiors: modular kitchen, wardrobes, false ceiling from 3 vendors",
+          "detail": "Per sq ft of cabinet / shutter / ceiling; what hardware is included"
+        }
+      ]
+    },
+    {
+      "group": "Labour and site",
+      "items": [
+        {
+          "id": "thek",
+          "title": "Thekedar rate per sq ft for grey structure, with and without centring",
+          "detail": "Ask 3 thekedars; what they exclude (water, power, scaffolding)"
+        },
+        {
+          "id": "wages",
+          "title": "Daily wages: mason, helper, carpenter, bar bender",
+          "detail": "Check against UP minimum wage notifications"
+        },
+        {
+          "id": "finlab",
+          "title": "Finishing labour: tiles per sq ft, painter per sq ft, plumber per toilet, electrician per point",
+          "detail": ""
+        },
+        {
+          "id": "equip",
+          "title": "Equipment hire: mixer, vibrator, centring plates per sq ft, scaffolding",
+          "detail": "Daily or per-slab rates"
+        },
+        {
+          "id": "transport",
+          "title": "Transport and unloading charges per trip",
+          "detail": ""
+        },
+        {
+          "id": "bore",
+          "title": "Borewell rigs: rate per ft and casing pipe, typical water depth in the area",
+          "detail": "Ask neighbours how deep their bores are"
+        },
+        {
+          "id": "supervisor",
+          "title": "Supervisor and site engineer salaries; how many sites each can handle",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "group": "Market and competition",
+      "items": [
+        {
+          "id": "comp",
+          "title": "Per sq ft packages of 5 local contractors and 2 national firms",
+          "detail": "What each includes, excludes, payment schedule, warranty, timeline"
+        },
+        {
+          "id": "plots",
+          "title": "Typical plot sizes and floors your clients build",
+          "detail": "Most common in your town: plot size, G+1 vs G+2"
+        },
+        {
+          "id": "loans",
+          "title": "Home-loan disbursement stages at local banks",
+          "detail": "Your payment schedule should match them"
+        },
+        {
+          "id": "soil",
+          "title": "Soil type, safe bearing capacity, water table; cost of a soil test",
+          "detail": "Sets foundation depth and size"
+        },
+        {
+          "id": "seismic",
+          "title": "Seismic zone and code requirements",
+          "detail": "Gorakhpur region is zone IV: ductile detailing"
+        },
+        {
+          "id": "competitorgap",
+          "title": "What clients complain about with local contractors",
+          "detail": "Delays, hidden extras, leaks: your selling points"
+        }
+      ]
+    },
+    {
+      "group": "Government and legal",
+      "items": [
+        {
+          "id": "approval",
+          "title": "Map approval process and fees at the development authority or nagar palika",
+          "detail": "Time taken and documents"
+        },
+        {
+          "id": "conn",
+          "title": "Electricity connection (UPPCL Jhatpat portal) and water connection charges",
+          "detail": ""
+        },
+        {
+          "id": "reg",
+          "title": "Stamp duty and registration (7% / 6% / 6.5% + 1%), circle rates in your areas",
+          "detail": ""
+        },
+        {
+          "id": "gst",
+          "title": "GST registration and the correct rate for house construction contracts",
+          "detail": "Ask a CA: 18% works contract or a lower rate"
+        },
+        {
+          "id": "cess",
+          "title": "BOCW labour cess (1%), labour insurance, contractor all-risk policy",
+          "detail": ""
+        },
+        {
+          "id": "contract",
+          "title": "Contract template: scope, brands list, payment milestones, escalation clause, warranty",
+          "detail": "Escalation if steel or cement moves more than 5%"
+        }
+      ]
+    }
+  ]
+}
